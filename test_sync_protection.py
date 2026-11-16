@@ -6,7 +6,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from check_alignment import LIVE_CERTS, guard_length_bias, guard_runs_test
+from check_alignment import LIVE_CERTS, guard_hedge_ratio, guard_length_bias, guard_runs_test
 from verify_sync import validate
 
 
@@ -104,6 +104,33 @@ class SyncProtectionTests(unittest.TestCase):
         root = Path(__file__).parent
         result = subprocess.run([sys.executable, str(root / "check_alignment.py"), "--bank-file", str(root / "synapse-question-bank.json"), "--threshold", "0"], capture_output=True, text=True)
         self.assertIn("existing guards: PASS", result.stdout)
+
+    def test_hedge_ratio_treats_zero_over_zero_as_balanced_not_leak(self):
+        self.assertIn("CTAL-AT", LIVE_CERTS)
+        balanced = {
+            "meta": {"version": "1.11.0"},
+            "questions": [
+                {
+                    "id": f"at-{i}",
+                    "cert": "CTAL-AT",
+                    "answer": 0,
+                    "locales": {
+                        lang: {"options": ["Neutral option one", "Neutral option two", "Neutral option three", "Neutral option four"]}
+                        for lang in ("pt", "en")
+                    },
+                }
+                for i in range(10)
+            ],
+        }
+        p_ok = self.source / "hedge_zero_zero.json"
+        self.write(p_ok, balanced)
+        self.assertTrue(guard_hedge_ratio(p_ok)[0])
+
+        leaked = copy.deepcopy(balanced)
+        leaked["questions"][0]["locales"]["en"]["options"][0] = "Always neutral option one"
+        p_leak = self.source / "hedge_leak.json"
+        self.write(p_leak, leaked)
+        self.assertFalse(guard_hedge_ratio(p_leak)[0])
 
 
 if __name__ == "__main__":

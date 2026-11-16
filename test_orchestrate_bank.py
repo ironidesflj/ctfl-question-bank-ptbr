@@ -147,6 +147,21 @@ class OrchestrateBankTests(unittest.TestCase):
             self.assertFalse(bad["ok"])
             self.assertEqual(bad["fails"][0]["gate"], "POOL_SWAP")
 
+    def test_validates_ctal_at_agile_domain(self):
+        q = make_question(qid="ctalat-999", cert="CTAL-AT", chapter=1, domain="agile")
+        q["lo"] = "CTAL-AT-1.1.1"
+        fails, _ = orchestrate_bank.check_question_schema_and_editorial(
+            q, expected_existing=False, known_ids=set(), bank_stems=[]
+        )
+        self.assertEqual(fails, [])
+
+        bad = make_question(qid="ctalat-998", cert="CTAL-AT", chapter=1, domain="manager")
+        bad["lo"] = "CTAL-AT-1.1.1"
+        bad_fails, _ = orchestrate_bank.check_question_schema_and_editorial(
+            bad, expected_existing=False, known_ids=set(), bank_stems=[]
+        )
+        self.assertTrue(any(f["gate"] == "SCHEMA" for f in bad_fails))
+
 
 if __name__ == "__main__":
     unittest.main()

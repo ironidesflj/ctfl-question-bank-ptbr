@@ -26,12 +26,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 
-VALID_CERTS = {"CTFL", "CTFL-AT", "CTAL-TA", "CTAL-TM", "CT-AI"}
+VALID_CERTS = {"CTFL", "CTFL-AT", "CTAL-TA", "CTAL-TM", "CT-AI", "CTAL-AT"}
 DOMAIN_BY_CERT = {
     "CTFL": {1: "fund", 2: "proc", 3: "est", 4: "tec", 5: "mgmt", 6: "fer"},
     "CTAL-TA": "analyst",
     "CTAL-TM": "manager",
     "CT-AI": "ai",
+    "CTAL-AT": "agile",
 }
 LETTER_RE = re.compile(
     r"(op[çc][ãa]o\s+[abcd]\b|alternativa\s+[abcd]\b|letra\s+[abcd]\b"
@@ -434,9 +435,9 @@ def simulate_plan(
                 ctfl_g2_added = merge_unique_ids(baselines["check_alignment_topic_baseline.ctfl-questions-ptbr.json"]["ids"], ctfl_only)
 
         # Optional meta patches declared in step
+        certs_meta = synapse_bank["meta"].setdefault("certifications", {})
         for cert_name, cert_patch in step.get("meta_cert_patches", {}).items():
-            if cert_name in synapse_bank["meta"].get("certifications", {}):
-                synapse_bank["meta"]["certifications"][cert_name].update(cert_patch)
+            certs_meta.setdefault(cert_name, {}).update(cert_patch)
 
         step_summaries.append({
             "step": name,

@@ -59,11 +59,11 @@ from pathlib import Path
 
 CERTS_CANONICAL = ["CTFL", "CTFL-AT", "CTAL-TA", "CTAL-TM", "CT-AI"]
 
-# Certs reachable in the app today (VALID_CERTS in ctfl-app/src/certs.js).
-# CTFL-AT remains LATENT: real data-quality debt, but not user-facing
-# until promoted to live, so its guard failures are reported (visibility)
-# but must NOT block CI for the live certs.
-LIVE_CERTS = {"CTFL", "CTAL-TA", "CTAL-TM", "CT-AI"}  # CT-AI v2.0 promovido (v1.9.0)
+# Certs reachable in the app today (VALID_CERTS in ctfl-app/src/certs.js) +
+# promoted M2 certification. CTFL-AT remains LATENT (v2014 sunset): real
+# data-quality debt, so its guard failures are reported (visibility) but do
+# NOT block CI for the live/promoted certs.
+LIVE_CERTS = {"CTFL", "CTAL-TA", "CTAL-TM", "CT-AI", "CTAL-AT"}  # M2: CTAL-AT promovido a LIVE
 
 # Guard 12 — hedge/absolute lexicon (as specified in F1.3 task).
 # These are "absolutist" qualifiers; the guard name says "hedge" but the word
@@ -546,7 +546,14 @@ def guard_hedge_ratio(bank_path: Path) -> tuple:
                         n_d += 1
             rc = (h_c / n_c) if n_c else 0.0
             rd = (h_d / n_d) if n_d else 0.0
-            ratio = (rc / rd) if rd > 0 else float("inf")
+            # M2-fix: 0/0 = zero hedge em corretas E distratores = equilíbrio perfeito
+            # (ratio convencionado 1.0). rc>0 com rd=0 segue ∞ (vazamento real).
+            if rd > 0:
+                ratio = rc / rd
+            elif rc == 0:
+                ratio = 1.0
+            else:
+                ratio = float("inf")
             row[lang] = (rc, rd, ratio, n_c)
             if ratio < HEDGE_RATIO_MIN or ratio > HEDGE_RATIO_MAX:
                 failures.append((cert, lang, rc, rd, ratio))

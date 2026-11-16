@@ -1,8 +1,8 @@
 # Synapse — Banco de Questões Multi-Certificação ISTQB (PT-BR + EN)
 
 Banco de questões bilíngue para preparação a certificações ISTQB. Dois arquivos:
-- `ctfl-questions-ptbr.json` — só CTFL v4.0 (300 questões), consumido pelo [`ctfl-app`](https://github.com/ironidesflj/ctfl-app)
-- `synapse-question-bank.json` — todas as 5 certificações (1100 questões)
+- `ctfl-questions-ptbr.json` — só CTFL v4.0 (500 questões), consumido pelo [`ctfl-app`](https://github.com/ironidesflj/ctfl-app)
+- `synapse-question-bank.json` — todas as 6 certificações (2.370 questões)
 
 ## IDs públicas Axon (em preparação)
 
@@ -40,7 +40,7 @@ e as fatias completas. `test_sync_protection.py` cobre as falhas que o sync
 deve bloquear. O workflow valida qualidade antes de copiar/abrir PR, regenera
 fatias e não usa auto-merge. Conteúdo diferente na mesma versão exige bump
 na fonte. Verificações novas não estão ativas no GitHub até o envio autorizado.
-O projeto evoluiu para o **Synapse**, englobando múltiplas certificações (total de 1.100 questões).
+O projeto evoluiu para o **Synapse**, englobando múltiplas certificações (total de 2.370 questões).
 
 **Conteúdo no Ar (Lançado):**
 - **CTFL v4.0:** 500 questões
@@ -48,8 +48,8 @@ O projeto evoluiu para o **Synapse**, englobando múltiplas certificações (tot
 - **CTAL-TM v3.0:** 500 questões (guardas live verdes)
 - **CT-AI v2.0:** 360 questões (v1.9.0; 243 estudo / 117 simulado; guardas live verdes)
 
-**Roadmap de Lançamentos Futuros (Em Breve):**
-- **CTAL-AT v2.0:** (em breve — syllabus v2.0, sem questões publicadas ainda)
+**Roadmap / Status M2 (Pronta no Banco para Promoção no App):**
+- **CTAL-AT v2.0:** 360 questões integradas e normalizadas (v1.11.0 / M2; 234 estudo / 126 simulado · 40Q · 52 pts · corte 34 · guardas live verdes; aguarda liberação na UI do app)
 
 **Conteúdo Legado:**
 - **CTFL-AT (Agile Tester v2014):** 200 itens (adormecido/sunset pela ISTQB, substituído pelo CTAL-AT v2.0. O conteúdo é mantido por razões de arquivo e não está listado nos próximos lançamentos da UI).
@@ -103,6 +103,7 @@ prontos pro app, chaveados por `cert.id` (`ctfl`, `ctal-ta`).
 | CTAL-TA | 450 | Advanced Level Test Analyst v4.0 | **No ar** |
 | CTAL-TM | 500 | Advanced Level Test Manager v3.0 | **No ar** |
 | CT-AI | 360 | Certified Tester AI Testing v2.0 | **No ar** (v1.9.0; 40Q · 44 pts · corte 29) |
+| CTAL-AT | 360 | Advanced Level Agile Tester v2.0 | Pronta / `LIVE_CERTS` (v1.11.0; 40Q · 52 pts · corte 34 · aguarda app) |
 | CTFL-AT | 200 | Agile Tester Extension v2014 | Legado / Adormecido |
 
 ## Scripts
