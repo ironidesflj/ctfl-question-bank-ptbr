@@ -4,21 +4,20 @@ Banco de questões bilíngue para preparação a certificações ISTQB. Dois arq
 - `ctfl-questions-ptbr.json` — só CTFL v4.0 (500 questões), consumido pelo [`ctfl-app`](https://github.com/ironidesflj/ctfl-app)
 - `synapse-question-bank.json` — todas as 6 certificações (2.370 questões)
 
-## IDs públicas Axon (em preparação)
+## IDs públicas Axon
 
-Os ledgers em `axon/*-public-ids.json` reservam IDs para as 431 questões dos
-pools de estudo das três provas ativas: CTFL (220), CTAL-TA (110) e CTAL-TM
-(101). Cada ID pública aponta para a ID interna existente; nenhuma questão,
-gabarito ou chave de progresso do aluno foi alterada. Os 269 itens de simulado
-e as 400 questões CTFL-AT/CT-AI fora do escopo ativo não entram nesses ledgers.
-`python3 verify_axon_ids.py` valida sequência, unicidade, pool de estudo PT-BR,
-referências explícitas e exclusão do pool de simulado. No CI,
-`--against-parent` também impede remapear IDs já reservadas. Os mapas em
-`axon/*-reference-candidates.json` contêm 381 referências candidatas e 50 itens
-`held` para revisão editorial final, listados em
-`editorial/axon-study-reference-held.md`. As referências ainda são provisórias;
-nenhuma está aprovada para manifesto. Nenhum snapshot ou manifesto foi
-publicado, e inclusão no ledger não aprova nem publica conteúdo no hub.
+431 vínculos publicados preservados e 959 candidatos adicionais. Estudo por prova
+CTFL 342, CTAL-TA 266, CTAL-TM 305, CT-AI 243 e CTAL-AT 234. Ficam fora 780
+simulados e 200 CTFL-AT. Reservar uma sequência não publica a questão.
+
+Para ampliar, obtenha os syllabi oficiais de SOURCES em extend_axon.py como
+<slug>.pdf e execute `python3 extend_axon.py DIRETORIO` com pypdf instalado.
+O script só acrescenta IDs após lastIssued, em ordem de ID interna, e procura o
+código do objetivo de aprendizagem no PDF. Isso não substitui revisão editorial.
+Revise o diff e rode `python3 verify_axon_ids.py --against-parent` no commit.
+Nunca retire reservas ou recicle IDs. A ingestão SYN exige revisão no Hub.
+
+### Histórico
 
 A revisão das 50 retenções foi concluída: 431 referências candidatas e nenhuma
 retida. As oito correções finais mantiveram IDs e índices de resposta. Duas

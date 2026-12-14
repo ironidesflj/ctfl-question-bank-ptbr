@@ -1,7 +1,7 @@
 {
   "exam": "ctal-ta",
   "lang": "pt-BR",
-  "lastIssued": 110,
+  "lastIssued": 266,
   "mappings": [
     {
       "internalId": "ctalta-03",
@@ -442,6 +442,630 @@
     {
       "internalId": "ctalta-200",
       "publicId": "SYN-CTALTA-00110"
+    },
+    {
+      "internalId": "ctalta-203",
+      "publicId": "SYN-CTALTA-00111"
+    },
+    {
+      "internalId": "ctalta-204",
+      "publicId": "SYN-CTALTA-00112"
+    },
+    {
+      "internalId": "ctalta-205",
+      "publicId": "SYN-CTALTA-00113"
+    },
+    {
+      "internalId": "ctalta-207",
+      "publicId": "SYN-CTALTA-00114"
+    },
+    {
+      "internalId": "ctalta-213",
+      "publicId": "SYN-CTALTA-00115"
+    },
+    {
+      "internalId": "ctalta-214",
+      "publicId": "SYN-CTALTA-00116"
+    },
+    {
+      "internalId": "ctalta-215",
+      "publicId": "SYN-CTALTA-00117"
+    },
+    {
+      "internalId": "ctalta-216",
+      "publicId": "SYN-CTALTA-00118"
+    },
+    {
+      "internalId": "ctalta-217",
+      "publicId": "SYN-CTALTA-00119"
+    },
+    {
+      "internalId": "ctalta-218",
+      "publicId": "SYN-CTALTA-00120"
+    },
+    {
+      "internalId": "ctalta-219",
+      "publicId": "SYN-CTALTA-00121"
+    },
+    {
+      "internalId": "ctalta-220",
+      "publicId": "SYN-CTALTA-00122"
+    },
+    {
+      "internalId": "ctalta-221",
+      "publicId": "SYN-CTALTA-00123"
+    },
+    {
+      "internalId": "ctalta-223",
+      "publicId": "SYN-CTALTA-00124"
+    },
+    {
+      "internalId": "ctalta-224",
+      "publicId": "SYN-CTALTA-00125"
+    },
+    {
+      "internalId": "ctalta-227",
+      "publicId": "SYN-CTALTA-00126"
+    },
+    {
+      "internalId": "ctalta-228",
+      "publicId": "SYN-CTALTA-00127"
+    },
+    {
+      "internalId": "ctalta-229",
+      "publicId": "SYN-CTALTA-00128"
+    },
+    {
+      "internalId": "ctalta-230",
+      "publicId": "SYN-CTALTA-00129"
+    },
+    {
+      "internalId": "ctalta-245",
+      "publicId": "SYN-CTALTA-00130"
+    },
+    {
+      "internalId": "ctalta-246",
+      "publicId": "SYN-CTALTA-00131"
+    },
+    {
+      "internalId": "ctalta-247",
+      "publicId": "SYN-CTALTA-00132"
+    },
+    {
+      "internalId": "ctalta-248",
+      "publicId": "SYN-CTALTA-00133"
+    },
+    {
+      "internalId": "ctalta-249",
+      "publicId": "SYN-CTALTA-00134"
+    },
+    {
+      "internalId": "ctalta-250",
+      "publicId": "SYN-CTALTA-00135"
+    },
+    {
+      "internalId": "ctalta-251",
+      "publicId": "SYN-CTALTA-00136"
+    },
+    {
+      "internalId": "ctalta-252",
+      "publicId": "SYN-CTALTA-00137"
+    },
+    {
+      "internalId": "ctalta-253",
+      "publicId": "SYN-CTALTA-00138"
+    },
+    {
+      "internalId": "ctalta-254",
+      "publicId": "SYN-CTALTA-00139"
+    },
+    {
+      "internalId": "ctalta-255",
+      "publicId": "SYN-CTALTA-00140"
+    },
+    {
+      "internalId": "ctalta-256",
+      "publicId": "SYN-CTALTA-00141"
+    },
+    {
+      "internalId": "ctalta-257",
+      "publicId": "SYN-CTALTA-00142"
+    },
+    {
+      "internalId": "ctalta-258",
+      "publicId": "SYN-CTALTA-00143"
+    },
+    {
+      "internalId": "ctalta-259",
+      "publicId": "SYN-CTALTA-00144"
+    },
+    {
+      "internalId": "ctalta-260",
+      "publicId": "SYN-CTALTA-00145"
+    },
+    {
+      "internalId": "ctalta-261",
+      "publicId": "SYN-CTALTA-00146"
+    },
+    {
+      "internalId": "ctalta-262",
+      "publicId": "SYN-CTALTA-00147"
+    },
+    {
+      "internalId": "ctalta-263",
+      "publicId": "SYN-CTALTA-00148"
+    },
+    {
+      "internalId": "ctalta-264",
+      "publicId": "SYN-CTALTA-00149"
+    },
+    {
+      "internalId": "ctalta-265",
+      "publicId": "SYN-CTALTA-00150"
+    },
+    {
+      "internalId": "ctalta-266",
+      "publicId": "SYN-CTALTA-00151"
+    },
+    {
+      "internalId": "ctalta-267",
+      "publicId": "SYN-CTALTA-00152"
+    },
+    {
+      "internalId": "ctalta-269",
+      "publicId": "SYN-CTALTA-00153"
+    },
+    {
+      "internalId": "ctalta-270",
+      "publicId": "SYN-CTALTA-00154"
+    },
+    {
+      "internalId": "ctalta-271",
+      "publicId": "SYN-CTALTA-00155"
+    },
+    {
+      "internalId": "ctalta-272",
+      "publicId": "SYN-CTALTA-00156"
+    },
+    {
+      "internalId": "ctalta-274",
+      "publicId": "SYN-CTALTA-00157"
+    },
+    {
+      "internalId": "ctalta-277",
+      "publicId": "SYN-CTALTA-00158"
+    },
+    {
+      "internalId": "ctalta-280",
+      "publicId": "SYN-CTALTA-00159"
+    },
+    {
+      "internalId": "ctalta-281",
+      "publicId": "SYN-CTALTA-00160"
+    },
+    {
+      "internalId": "ctalta-282",
+      "publicId": "SYN-CTALTA-00161"
+    },
+    {
+      "internalId": "ctalta-284",
+      "publicId": "SYN-CTALTA-00162"
+    },
+    {
+      "internalId": "ctalta-287",
+      "publicId": "SYN-CTALTA-00163"
+    },
+    {
+      "internalId": "ctalta-289",
+      "publicId": "SYN-CTALTA-00164"
+    },
+    {
+      "internalId": "ctalta-291",
+      "publicId": "SYN-CTALTA-00165"
+    },
+    {
+      "internalId": "ctalta-293",
+      "publicId": "SYN-CTALTA-00166"
+    },
+    {
+      "internalId": "ctalta-294",
+      "publicId": "SYN-CTALTA-00167"
+    },
+    {
+      "internalId": "ctalta-295",
+      "publicId": "SYN-CTALTA-00168"
+    },
+    {
+      "internalId": "ctalta-296",
+      "publicId": "SYN-CTALTA-00169"
+    },
+    {
+      "internalId": "ctalta-297",
+      "publicId": "SYN-CTALTA-00170"
+    },
+    {
+      "internalId": "ctalta-298",
+      "publicId": "SYN-CTALTA-00171"
+    },
+    {
+      "internalId": "ctalta-299",
+      "publicId": "SYN-CTALTA-00172"
+    },
+    {
+      "internalId": "ctalta-301",
+      "publicId": "SYN-CTALTA-00173"
+    },
+    {
+      "internalId": "ctalta-303",
+      "publicId": "SYN-CTALTA-00174"
+    },
+    {
+      "internalId": "ctalta-304",
+      "publicId": "SYN-CTALTA-00175"
+    },
+    {
+      "internalId": "ctalta-305",
+      "publicId": "SYN-CTALTA-00176"
+    },
+    {
+      "internalId": "ctalta-306",
+      "publicId": "SYN-CTALTA-00177"
+    },
+    {
+      "internalId": "ctalta-307",
+      "publicId": "SYN-CTALTA-00178"
+    },
+    {
+      "internalId": "ctalta-308",
+      "publicId": "SYN-CTALTA-00179"
+    },
+    {
+      "internalId": "ctalta-309",
+      "publicId": "SYN-CTALTA-00180"
+    },
+    {
+      "internalId": "ctalta-310",
+      "publicId": "SYN-CTALTA-00181"
+    },
+    {
+      "internalId": "ctalta-311",
+      "publicId": "SYN-CTALTA-00182"
+    },
+    {
+      "internalId": "ctalta-312",
+      "publicId": "SYN-CTALTA-00183"
+    },
+    {
+      "internalId": "ctalta-314",
+      "publicId": "SYN-CTALTA-00184"
+    },
+    {
+      "internalId": "ctalta-315",
+      "publicId": "SYN-CTALTA-00185"
+    },
+    {
+      "internalId": "ctalta-316",
+      "publicId": "SYN-CTALTA-00186"
+    },
+    {
+      "internalId": "ctalta-317",
+      "publicId": "SYN-CTALTA-00187"
+    },
+    {
+      "internalId": "ctalta-318",
+      "publicId": "SYN-CTALTA-00188"
+    },
+    {
+      "internalId": "ctalta-319",
+      "publicId": "SYN-CTALTA-00189"
+    },
+    {
+      "internalId": "ctalta-320",
+      "publicId": "SYN-CTALTA-00190"
+    },
+    {
+      "internalId": "ctalta-321",
+      "publicId": "SYN-CTALTA-00191"
+    },
+    {
+      "internalId": "ctalta-322",
+      "publicId": "SYN-CTALTA-00192"
+    },
+    {
+      "internalId": "ctalta-323",
+      "publicId": "SYN-CTALTA-00193"
+    },
+    {
+      "internalId": "ctalta-332",
+      "publicId": "SYN-CTALTA-00194"
+    },
+    {
+      "internalId": "ctalta-335",
+      "publicId": "SYN-CTALTA-00195"
+    },
+    {
+      "internalId": "ctalta-336",
+      "publicId": "SYN-CTALTA-00196"
+    },
+    {
+      "internalId": "ctalta-337",
+      "publicId": "SYN-CTALTA-00197"
+    },
+    {
+      "internalId": "ctalta-338",
+      "publicId": "SYN-CTALTA-00198"
+    },
+    {
+      "internalId": "ctalta-342",
+      "publicId": "SYN-CTALTA-00199"
+    },
+    {
+      "internalId": "ctalta-343",
+      "publicId": "SYN-CTALTA-00200"
+    },
+    {
+      "internalId": "ctalta-344",
+      "publicId": "SYN-CTALTA-00201"
+    },
+    {
+      "internalId": "ctalta-345",
+      "publicId": "SYN-CTALTA-00202"
+    },
+    {
+      "internalId": "ctalta-346",
+      "publicId": "SYN-CTALTA-00203"
+    },
+    {
+      "internalId": "ctalta-347",
+      "publicId": "SYN-CTALTA-00204"
+    },
+    {
+      "internalId": "ctalta-348",
+      "publicId": "SYN-CTALTA-00205"
+    },
+    {
+      "internalId": "ctalta-352",
+      "publicId": "SYN-CTALTA-00206"
+    },
+    {
+      "internalId": "ctalta-353",
+      "publicId": "SYN-CTALTA-00207"
+    },
+    {
+      "internalId": "ctalta-354",
+      "publicId": "SYN-CTALTA-00208"
+    },
+    {
+      "internalId": "ctalta-355",
+      "publicId": "SYN-CTALTA-00209"
+    },
+    {
+      "internalId": "ctalta-356",
+      "publicId": "SYN-CTALTA-00210"
+    },
+    {
+      "internalId": "ctalta-357",
+      "publicId": "SYN-CTALTA-00211"
+    },
+    {
+      "internalId": "ctalta-359",
+      "publicId": "SYN-CTALTA-00212"
+    },
+    {
+      "internalId": "ctalta-363",
+      "publicId": "SYN-CTALTA-00213"
+    },
+    {
+      "internalId": "ctalta-365",
+      "publicId": "SYN-CTALTA-00214"
+    },
+    {
+      "internalId": "ctalta-368",
+      "publicId": "SYN-CTALTA-00215"
+    },
+    {
+      "internalId": "ctalta-370",
+      "publicId": "SYN-CTALTA-00216"
+    },
+    {
+      "internalId": "ctalta-372",
+      "publicId": "SYN-CTALTA-00217"
+    },
+    {
+      "internalId": "ctalta-373",
+      "publicId": "SYN-CTALTA-00218"
+    },
+    {
+      "internalId": "ctalta-374",
+      "publicId": "SYN-CTALTA-00219"
+    },
+    {
+      "internalId": "ctalta-376",
+      "publicId": "SYN-CTALTA-00220"
+    },
+    {
+      "internalId": "ctalta-378",
+      "publicId": "SYN-CTALTA-00221"
+    },
+    {
+      "internalId": "ctalta-379",
+      "publicId": "SYN-CTALTA-00222"
+    },
+    {
+      "internalId": "ctalta-381",
+      "publicId": "SYN-CTALTA-00223"
+    },
+    {
+      "internalId": "ctalta-382",
+      "publicId": "SYN-CTALTA-00224"
+    },
+    {
+      "internalId": "ctalta-383",
+      "publicId": "SYN-CTALTA-00225"
+    },
+    {
+      "internalId": "ctalta-385",
+      "publicId": "SYN-CTALTA-00226"
+    },
+    {
+      "internalId": "ctalta-386",
+      "publicId": "SYN-CTALTA-00227"
+    },
+    {
+      "internalId": "ctalta-389",
+      "publicId": "SYN-CTALTA-00228"
+    },
+    {
+      "internalId": "ctalta-390",
+      "publicId": "SYN-CTALTA-00229"
+    },
+    {
+      "internalId": "ctalta-391",
+      "publicId": "SYN-CTALTA-00230"
+    },
+    {
+      "internalId": "ctalta-393",
+      "publicId": "SYN-CTALTA-00231"
+    },
+    {
+      "internalId": "ctalta-395",
+      "publicId": "SYN-CTALTA-00232"
+    },
+    {
+      "internalId": "ctalta-396",
+      "publicId": "SYN-CTALTA-00233"
+    },
+    {
+      "internalId": "ctalta-400",
+      "publicId": "SYN-CTALTA-00234"
+    },
+    {
+      "internalId": "ctalta-402",
+      "publicId": "SYN-CTALTA-00235"
+    },
+    {
+      "internalId": "ctalta-403",
+      "publicId": "SYN-CTALTA-00236"
+    },
+    {
+      "internalId": "ctalta-404",
+      "publicId": "SYN-CTALTA-00237"
+    },
+    {
+      "internalId": "ctalta-406",
+      "publicId": "SYN-CTALTA-00238"
+    },
+    {
+      "internalId": "ctalta-408",
+      "publicId": "SYN-CTALTA-00239"
+    },
+    {
+      "internalId": "ctalta-409",
+      "publicId": "SYN-CTALTA-00240"
+    },
+    {
+      "internalId": "ctalta-410",
+      "publicId": "SYN-CTALTA-00241"
+    },
+    {
+      "internalId": "ctalta-412",
+      "publicId": "SYN-CTALTA-00242"
+    },
+    {
+      "internalId": "ctalta-413",
+      "publicId": "SYN-CTALTA-00243"
+    },
+    {
+      "internalId": "ctalta-415",
+      "publicId": "SYN-CTALTA-00244"
+    },
+    {
+      "internalId": "ctalta-416",
+      "publicId": "SYN-CTALTA-00245"
+    },
+    {
+      "internalId": "ctalta-417",
+      "publicId": "SYN-CTALTA-00246"
+    },
+    {
+      "internalId": "ctalta-418",
+      "publicId": "SYN-CTALTA-00247"
+    },
+    {
+      "internalId": "ctalta-421",
+      "publicId": "SYN-CTALTA-00248"
+    },
+    {
+      "internalId": "ctalta-422",
+      "publicId": "SYN-CTALTA-00249"
+    },
+    {
+      "internalId": "ctalta-423",
+      "publicId": "SYN-CTALTA-00250"
+    },
+    {
+      "internalId": "ctalta-424",
+      "publicId": "SYN-CTALTA-00251"
+    },
+    {
+      "internalId": "ctalta-426",
+      "publicId": "SYN-CTALTA-00252"
+    },
+    {
+      "internalId": "ctalta-427",
+      "publicId": "SYN-CTALTA-00253"
+    },
+    {
+      "internalId": "ctalta-429",
+      "publicId": "SYN-CTALTA-00254"
+    },
+    {
+      "internalId": "ctalta-431",
+      "publicId": "SYN-CTALTA-00255"
+    },
+    {
+      "internalId": "ctalta-432",
+      "publicId": "SYN-CTALTA-00256"
+    },
+    {
+      "internalId": "ctalta-433",
+      "publicId": "SYN-CTALTA-00257"
+    },
+    {
+      "internalId": "ctalta-438",
+      "publicId": "SYN-CTALTA-00258"
+    },
+    {
+      "internalId": "ctalta-439",
+      "publicId": "SYN-CTALTA-00259"
+    },
+    {
+      "internalId": "ctalta-441",
+      "publicId": "SYN-CTALTA-00260"
+    },
+    {
+      "internalId": "ctalta-442",
+      "publicId": "SYN-CTALTA-00261"
+    },
+    {
+      "internalId": "ctalta-443",
+      "publicId": "SYN-CTALTA-00262"
+    },
+    {
+      "internalId": "ctalta-444",
+      "publicId": "SYN-CTALTA-00263"
+    },
+    {
+      "internalId": "ctalta-447",
+      "publicId": "SYN-CTALTA-00264"
+    },
+    {
+      "internalId": "ctalta-449",
+      "publicId": "SYN-CTALTA-00265"
+    },
+    {
+      "internalId": "ctalta-450",
+      "publicId": "SYN-CTALTA-00266"
     }
   ]
 }

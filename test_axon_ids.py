@@ -11,7 +11,7 @@ class AxonIdGuardTests(unittest.TestCase):
     def copy_inputs(self, root):
         (root / "axon").mkdir()
         paths = ["synapse-question-bank.json"]
-        for exam in ("ctfl", "ctal-ta", "ctal-tm"):
+        for exam in verify_axon_ids.EXAMS:
             paths.extend(
                 [
                     f"axon/{exam}-public-ids.json",
@@ -52,7 +52,7 @@ class AxonIdGuardTests(unittest.TestCase):
         questions = {question["id"]: question for question in bank["questions"]}
         references = {
             record["internalId"]: record
-            for exam in ("ctfl", "ctal-ta", "ctal-tm")
+            for exam in verify_axon_ids.EXAMS
             for record in json.loads(
                 (verify_axon_ids.ROOT / f"axon/{exam}-reference-candidates.json").read_text()
             )["records"]

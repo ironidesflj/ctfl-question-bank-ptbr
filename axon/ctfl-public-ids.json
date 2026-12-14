@@ -1,7 +1,7 @@
 {
   "exam": "ctfl",
   "lang": "pt-BR",
-  "lastIssued": 220,
+  "lastIssued": 342,
   "mappings": [
     {
       "internalId": "ch1-01",
@@ -882,6 +882,494 @@
     {
       "internalId": "ch6-15",
       "publicId": "SYN-CTFL-00220"
+    },
+    {
+      "internalId": "ch1-101",
+      "publicId": "SYN-CTFL-00221"
+    },
+    {
+      "internalId": "ch1-63",
+      "publicId": "SYN-CTFL-00222"
+    },
+    {
+      "internalId": "ch1-64",
+      "publicId": "SYN-CTFL-00223"
+    },
+    {
+      "internalId": "ch1-65",
+      "publicId": "SYN-CTFL-00224"
+    },
+    {
+      "internalId": "ch1-66",
+      "publicId": "SYN-CTFL-00225"
+    },
+    {
+      "internalId": "ch1-68",
+      "publicId": "SYN-CTFL-00226"
+    },
+    {
+      "internalId": "ch1-69",
+      "publicId": "SYN-CTFL-00227"
+    },
+    {
+      "internalId": "ch1-70",
+      "publicId": "SYN-CTFL-00228"
+    },
+    {
+      "internalId": "ch1-71",
+      "publicId": "SYN-CTFL-00229"
+    },
+    {
+      "internalId": "ch1-72",
+      "publicId": "SYN-CTFL-00230"
+    },
+    {
+      "internalId": "ch1-74",
+      "publicId": "SYN-CTFL-00231"
+    },
+    {
+      "internalId": "ch1-75",
+      "publicId": "SYN-CTFL-00232"
+    },
+    {
+      "internalId": "ch1-76",
+      "publicId": "SYN-CTFL-00233"
+    },
+    {
+      "internalId": "ch1-77",
+      "publicId": "SYN-CTFL-00234"
+    },
+    {
+      "internalId": "ch1-78",
+      "publicId": "SYN-CTFL-00235"
+    },
+    {
+      "internalId": "ch1-79",
+      "publicId": "SYN-CTFL-00236"
+    },
+    {
+      "internalId": "ch1-80",
+      "publicId": "SYN-CTFL-00237"
+    },
+    {
+      "internalId": "ch1-82",
+      "publicId": "SYN-CTFL-00238"
+    },
+    {
+      "internalId": "ch1-83",
+      "publicId": "SYN-CTFL-00239"
+    },
+    {
+      "internalId": "ch1-85",
+      "publicId": "SYN-CTFL-00240"
+    },
+    {
+      "internalId": "ch1-86",
+      "publicId": "SYN-CTFL-00241"
+    },
+    {
+      "internalId": "ch1-87",
+      "publicId": "SYN-CTFL-00242"
+    },
+    {
+      "internalId": "ch1-90",
+      "publicId": "SYN-CTFL-00243"
+    },
+    {
+      "internalId": "ch1-91",
+      "publicId": "SYN-CTFL-00244"
+    },
+    {
+      "internalId": "ch1-92",
+      "publicId": "SYN-CTFL-00245"
+    },
+    {
+      "internalId": "ch1-93",
+      "publicId": "SYN-CTFL-00246"
+    },
+    {
+      "internalId": "ch1-98",
+      "publicId": "SYN-CTFL-00247"
+    },
+    {
+      "internalId": "ch2-41",
+      "publicId": "SYN-CTFL-00248"
+    },
+    {
+      "internalId": "ch2-42",
+      "publicId": "SYN-CTFL-00249"
+    },
+    {
+      "internalId": "ch2-45",
+      "publicId": "SYN-CTFL-00250"
+    },
+    {
+      "internalId": "ch2-46",
+      "publicId": "SYN-CTFL-00251"
+    },
+    {
+      "internalId": "ch2-48",
+      "publicId": "SYN-CTFL-00252"
+    },
+    {
+      "internalId": "ch2-49",
+      "publicId": "SYN-CTFL-00253"
+    },
+    {
+      "internalId": "ch2-52",
+      "publicId": "SYN-CTFL-00254"
+    },
+    {
+      "internalId": "ch2-53",
+      "publicId": "SYN-CTFL-00255"
+    },
+    {
+      "internalId": "ch2-54",
+      "publicId": "SYN-CTFL-00256"
+    },
+    {
+      "internalId": "ch2-55",
+      "publicId": "SYN-CTFL-00257"
+    },
+    {
+      "internalId": "ch2-56",
+      "publicId": "SYN-CTFL-00258"
+    },
+    {
+      "internalId": "ch2-58",
+      "publicId": "SYN-CTFL-00259"
+    },
+    {
+      "internalId": "ch2-59",
+      "publicId": "SYN-CTFL-00260"
+    },
+    {
+      "internalId": "ch2-61",
+      "publicId": "SYN-CTFL-00261"
+    },
+    {
+      "internalId": "ch2-62",
+      "publicId": "SYN-CTFL-00262"
+    },
+    {
+      "internalId": "ch2-64",
+      "publicId": "SYN-CTFL-00263"
+    },
+    {
+      "internalId": "ch2-65",
+      "publicId": "SYN-CTFL-00264"
+    },
+    {
+      "internalId": "ch2-66",
+      "publicId": "SYN-CTFL-00265"
+    },
+    {
+      "internalId": "ch3-40",
+      "publicId": "SYN-CTFL-00266"
+    },
+    {
+      "internalId": "ch3-41",
+      "publicId": "SYN-CTFL-00267"
+    },
+    {
+      "internalId": "ch3-44",
+      "publicId": "SYN-CTFL-00268"
+    },
+    {
+      "internalId": "ch3-45",
+      "publicId": "SYN-CTFL-00269"
+    },
+    {
+      "internalId": "ch3-46",
+      "publicId": "SYN-CTFL-00270"
+    },
+    {
+      "internalId": "ch3-47",
+      "publicId": "SYN-CTFL-00271"
+    },
+    {
+      "internalId": "ch3-49",
+      "publicId": "SYN-CTFL-00272"
+    },
+    {
+      "internalId": "ch3-50",
+      "publicId": "SYN-CTFL-00273"
+    },
+    {
+      "internalId": "ch3-52",
+      "publicId": "SYN-CTFL-00274"
+    },
+    {
+      "internalId": "ch3-55",
+      "publicId": "SYN-CTFL-00275"
+    },
+    {
+      "internalId": "ch3-56",
+      "publicId": "SYN-CTFL-00276"
+    },
+    {
+      "internalId": "ch3-57",
+      "publicId": "SYN-CTFL-00277"
+    },
+    {
+      "internalId": "ch3-61",
+      "publicId": "SYN-CTFL-00278"
+    },
+    {
+      "internalId": "ch3-62",
+      "publicId": "SYN-CTFL-00279"
+    },
+    {
+      "internalId": "ch4-102",
+      "publicId": "SYN-CTFL-00280"
+    },
+    {
+      "internalId": "ch4-103",
+      "publicId": "SYN-CTFL-00281"
+    },
+    {
+      "internalId": "ch4-104",
+      "publicId": "SYN-CTFL-00282"
+    },
+    {
+      "internalId": "ch4-107",
+      "publicId": "SYN-CTFL-00283"
+    },
+    {
+      "internalId": "ch4-108",
+      "publicId": "SYN-CTFL-00284"
+    },
+    {
+      "internalId": "ch4-109",
+      "publicId": "SYN-CTFL-00285"
+    },
+    {
+      "internalId": "ch4-110",
+      "publicId": "SYN-CTFL-00286"
+    },
+    {
+      "internalId": "ch4-113",
+      "publicId": "SYN-CTFL-00287"
+    },
+    {
+      "internalId": "ch4-114",
+      "publicId": "SYN-CTFL-00288"
+    },
+    {
+      "internalId": "ch4-115",
+      "publicId": "SYN-CTFL-00289"
+    },
+    {
+      "internalId": "ch4-117",
+      "publicId": "SYN-CTFL-00290"
+    },
+    {
+      "internalId": "ch4-118",
+      "publicId": "SYN-CTFL-00291"
+    },
+    {
+      "internalId": "ch4-120",
+      "publicId": "SYN-CTFL-00292"
+    },
+    {
+      "internalId": "ch4-122",
+      "publicId": "SYN-CTFL-00293"
+    },
+    {
+      "internalId": "ch4-124",
+      "publicId": "SYN-CTFL-00294"
+    },
+    {
+      "internalId": "ch4-125",
+      "publicId": "SYN-CTFL-00295"
+    },
+    {
+      "internalId": "ch4-86",
+      "publicId": "SYN-CTFL-00296"
+    },
+    {
+      "internalId": "ch4-87",
+      "publicId": "SYN-CTFL-00297"
+    },
+    {
+      "internalId": "ch4-88",
+      "publicId": "SYN-CTFL-00298"
+    },
+    {
+      "internalId": "ch4-89",
+      "publicId": "SYN-CTFL-00299"
+    },
+    {
+      "internalId": "ch4-90",
+      "publicId": "SYN-CTFL-00300"
+    },
+    {
+      "internalId": "ch4-94",
+      "publicId": "SYN-CTFL-00301"
+    },
+    {
+      "internalId": "ch4-95",
+      "publicId": "SYN-CTFL-00302"
+    },
+    {
+      "internalId": "ch4-96",
+      "publicId": "SYN-CTFL-00303"
+    },
+    {
+      "internalId": "ch4-97",
+      "publicId": "SYN-CTFL-00304"
+    },
+    {
+      "internalId": "ch4-98",
+      "publicId": "SYN-CTFL-00305"
+    },
+    {
+      "internalId": "ch5-100",
+      "publicId": "SYN-CTFL-00306"
+    },
+    {
+      "internalId": "ch5-101",
+      "publicId": "SYN-CTFL-00307"
+    },
+    {
+      "internalId": "ch5-103",
+      "publicId": "SYN-CTFL-00308"
+    },
+    {
+      "internalId": "ch5-104",
+      "publicId": "SYN-CTFL-00309"
+    },
+    {
+      "internalId": "ch5-105",
+      "publicId": "SYN-CTFL-00310"
+    },
+    {
+      "internalId": "ch5-107",
+      "publicId": "SYN-CTFL-00311"
+    },
+    {
+      "internalId": "ch5-108",
+      "publicId": "SYN-CTFL-00312"
+    },
+    {
+      "internalId": "ch5-109",
+      "publicId": "SYN-CTFL-00313"
+    },
+    {
+      "internalId": "ch5-111",
+      "publicId": "SYN-CTFL-00314"
+    },
+    {
+      "internalId": "ch5-112",
+      "publicId": "SYN-CTFL-00315"
+    },
+    {
+      "internalId": "ch5-71",
+      "publicId": "SYN-CTFL-00316"
+    },
+    {
+      "internalId": "ch5-72",
+      "publicId": "SYN-CTFL-00317"
+    },
+    {
+      "internalId": "ch5-74",
+      "publicId": "SYN-CTFL-00318"
+    },
+    {
+      "internalId": "ch5-77",
+      "publicId": "SYN-CTFL-00319"
+    },
+    {
+      "internalId": "ch5-78",
+      "publicId": "SYN-CTFL-00320"
+    },
+    {
+      "internalId": "ch5-79",
+      "publicId": "SYN-CTFL-00321"
+    },
+    {
+      "internalId": "ch5-80",
+      "publicId": "SYN-CTFL-00322"
+    },
+    {
+      "internalId": "ch5-81",
+      "publicId": "SYN-CTFL-00323"
+    },
+    {
+      "internalId": "ch5-83",
+      "publicId": "SYN-CTFL-00324"
+    },
+    {
+      "internalId": "ch5-84",
+      "publicId": "SYN-CTFL-00325"
+    },
+    {
+      "internalId": "ch5-85",
+      "publicId": "SYN-CTFL-00326"
+    },
+    {
+      "internalId": "ch5-86",
+      "publicId": "SYN-CTFL-00327"
+    },
+    {
+      "internalId": "ch5-89",
+      "publicId": "SYN-CTFL-00328"
+    },
+    {
+      "internalId": "ch5-90",
+      "publicId": "SYN-CTFL-00329"
+    },
+    {
+      "internalId": "ch5-92",
+      "publicId": "SYN-CTFL-00330"
+    },
+    {
+      "internalId": "ch5-93",
+      "publicId": "SYN-CTFL-00331"
+    },
+    {
+      "internalId": "ch5-94",
+      "publicId": "SYN-CTFL-00332"
+    },
+    {
+      "internalId": "ch5-96",
+      "publicId": "SYN-CTFL-00333"
+    },
+    {
+      "internalId": "ch5-98",
+      "publicId": "SYN-CTFL-00334"
+    },
+    {
+      "internalId": "ch6-17",
+      "publicId": "SYN-CTFL-00335"
+    },
+    {
+      "internalId": "ch6-19",
+      "publicId": "SYN-CTFL-00336"
+    },
+    {
+      "internalId": "ch6-20",
+      "publicId": "SYN-CTFL-00337"
+    },
+    {
+      "internalId": "ch6-21",
+      "publicId": "SYN-CTFL-00338"
+    },
+    {
+      "internalId": "ch6-23",
+      "publicId": "SYN-CTFL-00339"
+    },
+    {
+      "internalId": "ch6-25",
+      "publicId": "SYN-CTFL-00340"
+    },
+    {
+      "internalId": "ch6-26",
+      "publicId": "SYN-CTFL-00341"
+    },
+    {
+      "internalId": "ch6-28",
+      "publicId": "SYN-CTFL-00342"
     }
   ]
 }
