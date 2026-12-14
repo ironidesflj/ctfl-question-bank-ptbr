@@ -450,8 +450,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.1.1",
-      "reviewNote": "Questão define estático por ausência de execução; mais diretamente FL-3.1.3."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.1.3",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00051",
@@ -486,8 +487,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.1.2",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.1",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00055",
@@ -495,8 +497,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.1",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.2",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00056",
@@ -504,8 +507,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.2",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.3",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00057",
@@ -513,8 +517,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.2",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.3",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00058",
@@ -522,8 +527,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.3",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.4",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00059",
@@ -531,8 +537,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.3",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.4",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00060",
@@ -540,8 +547,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.3",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.4",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00061",
@@ -549,8 +557,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.3",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.4",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00062",
@@ -558,8 +567,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.3",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.4",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00063",
@@ -567,8 +577,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.4",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.5",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00064",
@@ -576,8 +587,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.1.1",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.1.3",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00065",
@@ -585,8 +597,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.1",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.2",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00066",
@@ -594,8 +607,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.4",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.5",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00067",
@@ -603,8 +617,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.1",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.2",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00068",
@@ -612,8 +627,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.2",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.3",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00069",
@@ -621,8 +637,9 @@
       "state": "candidate",
       "confidence": "média",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.3",
-      "reviewNote": "Checklist aplicada durante revisão; confirmar se a seção de tipos de revisão é a melhor âncora."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.2",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00070",
@@ -630,8 +647,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.1.1",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.1.3",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00071",
@@ -639,8 +657,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.3",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.4",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00072",
@@ -648,8 +667,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.4",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.5",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00073",
@@ -676,7 +696,8 @@
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
       "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.2.2",
-      "reviewNote": "Correspondência temática direta."
+      "reviewNote": "Revisão bilíngue com preservação do índice de resposta.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00076",
@@ -1161,8 +1182,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.3.1",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — §5.3 Test Monitoring, Test Control and Test Completion",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00130",
@@ -1197,8 +1219,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.4.1",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.5.1",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00134",
@@ -1206,8 +1229,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.4.1",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.5.1",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00135",
@@ -1260,8 +1284,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.5.1",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.4.1",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00141",
@@ -1278,8 +1303,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.4.1",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.5.1",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00143",
@@ -1314,8 +1340,9 @@
       "state": "candidate",
       "confidence": "média",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.5.1",
-      "reviewNote": "DoR se relaciona a critérios e histórias ágeis; revisar se CTFL v4 cobre o termo explicitamente."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.1.3",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00147",
@@ -1575,8 +1602,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.2",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.3",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00176",
@@ -1602,8 +1630,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.1.2",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.1",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00179",
@@ -1611,8 +1640,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.2",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.3",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00180",
@@ -1629,8 +1659,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.3",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.4",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00182",
@@ -1765,8 +1796,9 @@
       "state": "candidate",
       "confidence": "média",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.4.1",
-      "reviewNote": "Conceito geral de técnicas baseadas em experiência; verificar LO específico."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.1.1",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00197",
@@ -1856,8 +1888,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.5.1",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.4.1",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00207",
@@ -1893,7 +1926,8 @@
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
       "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.2.1",
-      "reviewNote": "Correspondência temática direta."
+      "reviewNote": "Revisão bilíngue com preservação do índice de resposta.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00211",
@@ -1901,8 +1935,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.3.1",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — §5.3 Test Monitoring, Test Control and Test Completion",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00212",
@@ -1910,8 +1945,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.4.1",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.5.1",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00213",
@@ -1937,8 +1973,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.4.1",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.5.1",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00216",
@@ -1946,8 +1983,9 @@
       "state": "candidate",
       "confidence": "alta",
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.4.1",
-      "reviewNote": "Correspondência temática direta."
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.5.1",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00217",

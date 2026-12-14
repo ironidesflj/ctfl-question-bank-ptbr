@@ -134,8 +134,9 @@
       "state": "candidate",
       "confidence": "média",
       "reference": "https://istqb.org/wp-content/uploads/2026/05/ISTQB-_CTAI_Syllabus_v2.0_Release.pdf",
-      "referenceTitle": "ISTQB CT-AI v2.0 — LO AI-1.1.2",
-      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+      "referenceTitle": "ISTQB CT-AI v2.0 — LO AI-1.1.3",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "internalId": "aitest-105",
@@ -1844,8 +1845,9 @@
       "state": "candidate",
       "confidence": "média",
       "reference": "https://istqb.org/wp-content/uploads/2026/05/ISTQB-_CTAI_Syllabus_v2.0_Release.pdf",
-      "referenceTitle": "ISTQB CT-AI v2.0 — LO AI-5.1.1",
-      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+      "referenceTitle": "ISTQB CT-AI v2.0 — LO AI-5.1.2",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "internalId": "aitest-60",
@@ -1925,8 +1927,9 @@
       "state": "candidate",
       "confidence": "média",
       "reference": "https://istqb.org/wp-content/uploads/2026/05/ISTQB-_CTAI_Syllabus_v2.0_Release.pdf",
-      "referenceTitle": "ISTQB CT-AI v2.0 — LO AI-5.1.1",
-      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+      "referenceTitle": "ISTQB CT-AI v2.0 — LO AI-5.1.6",
+      "reviewNote": "Revisão temática do objetivo e da referência.",
+      "version": 2
     },
     {
       "internalId": "aitest-69",
