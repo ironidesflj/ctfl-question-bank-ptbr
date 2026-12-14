@@ -910,6 +910,1842 @@
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
       "referenceTitle": "Apply a cost-benefit calculation to estimate the added value of testing for stakeholders",
       "reviewNote": "Cost-benefit application directly matches LO."
+    },
+    {
+      "internalId": "ctaltm-208",
+      "publicId": "SYN-CTALTM-00102",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-209",
+      "publicId": "SYN-CTALTM-00103",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-210",
+      "publicId": "SYN-CTALTM-00104",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-211",
+      "publicId": "SYN-CTALTM-00105",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-212",
+      "publicId": "SYN-CTALTM-00106",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-213",
+      "publicId": "SYN-CTALTM-00107",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-214",
+      "publicId": "SYN-CTALTM-00108",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-215",
+      "publicId": "SYN-CTALTM-00109",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-216",
+      "publicId": "SYN-CTALTM-00110",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-217",
+      "publicId": "SYN-CTALTM-00111",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-218",
+      "publicId": "SYN-CTALTM-00112",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.4.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-219",
+      "publicId": "SYN-CTALTM-00113",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.4.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-220",
+      "publicId": "SYN-CTALTM-00114",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-221",
+      "publicId": "SYN-CTALTM-00115",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-222",
+      "publicId": "SYN-CTALTM-00116",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.7",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-227",
+      "publicId": "SYN-CTALTM-00117",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-228",
+      "publicId": "SYN-CTALTM-00118",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-229",
+      "publicId": "SYN-CTALTM-00119",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-230",
+      "publicId": "SYN-CTALTM-00120",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-231",
+      "publicId": "SYN-CTALTM-00121",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-232",
+      "publicId": "SYN-CTALTM-00122",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-233",
+      "publicId": "SYN-CTALTM-00123",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-236",
+      "publicId": "SYN-CTALTM-00124",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-237",
+      "publicId": "SYN-CTALTM-00125",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-238",
+      "publicId": "SYN-CTALTM-00126",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-239",
+      "publicId": "SYN-CTALTM-00127",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-240",
+      "publicId": "SYN-CTALTM-00128",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-242",
+      "publicId": "SYN-CTALTM-00129",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-244",
+      "publicId": "SYN-CTALTM-00130",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-246",
+      "publicId": "SYN-CTALTM-00131",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-248",
+      "publicId": "SYN-CTALTM-00132",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-250",
+      "publicId": "SYN-CTALTM-00133",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-252",
+      "publicId": "SYN-CTALTM-00134",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-254",
+      "publicId": "SYN-CTALTM-00135",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-256",
+      "publicId": "SYN-CTALTM-00136",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-258",
+      "publicId": "SYN-CTALTM-00137",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-260",
+      "publicId": "SYN-CTALTM-00138",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-262",
+      "publicId": "SYN-CTALTM-00139",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-264",
+      "publicId": "SYN-CTALTM-00140",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-266",
+      "publicId": "SYN-CTALTM-00141",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-268",
+      "publicId": "SYN-CTALTM-00142",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-269",
+      "publicId": "SYN-CTALTM-00143",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-270",
+      "publicId": "SYN-CTALTM-00144",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-271",
+      "publicId": "SYN-CTALTM-00145",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-272",
+      "publicId": "SYN-CTALTM-00146",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-273",
+      "publicId": "SYN-CTALTM-00147",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.4.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-274",
+      "publicId": "SYN-CTALTM-00148",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-275",
+      "publicId": "SYN-CTALTM-00149",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-276",
+      "publicId": "SYN-CTALTM-00150",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-277",
+      "publicId": "SYN-CTALTM-00151",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.7",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-278",
+      "publicId": "SYN-CTALTM-00152",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-279",
+      "publicId": "SYN-CTALTM-00153",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.4.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-280",
+      "publicId": "SYN-CTALTM-00154",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-281",
+      "publicId": "SYN-CTALTM-00155",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.7",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-282",
+      "publicId": "SYN-CTALTM-00156",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-283",
+      "publicId": "SYN-CTALTM-00157",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.4.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-284",
+      "publicId": "SYN-CTALTM-00158",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-286",
+      "publicId": "SYN-CTALTM-00159",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-288",
+      "publicId": "SYN-CTALTM-00160",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-290",
+      "publicId": "SYN-CTALTM-00161",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-292",
+      "publicId": "SYN-CTALTM-00162",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-294",
+      "publicId": "SYN-CTALTM-00163",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-296",
+      "publicId": "SYN-CTALTM-00164",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-298",
+      "publicId": "SYN-CTALTM-00165",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-299",
+      "publicId": "SYN-CTALTM-00166",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-300",
+      "publicId": "SYN-CTALTM-00167",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-301",
+      "publicId": "SYN-CTALTM-00168",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-302",
+      "publicId": "SYN-CTALTM-00169",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-303",
+      "publicId": "SYN-CTALTM-00170",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-304",
+      "publicId": "SYN-CTALTM-00171",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-305",
+      "publicId": "SYN-CTALTM-00172",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-306",
+      "publicId": "SYN-CTALTM-00173",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-308",
+      "publicId": "SYN-CTALTM-00174",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-310",
+      "publicId": "SYN-CTALTM-00175",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-312",
+      "publicId": "SYN-CTALTM-00176",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-314",
+      "publicId": "SYN-CTALTM-00177",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-316",
+      "publicId": "SYN-CTALTM-00178",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-317",
+      "publicId": "SYN-CTALTM-00179",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-318",
+      "publicId": "SYN-CTALTM-00180",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-319",
+      "publicId": "SYN-CTALTM-00181",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-320",
+      "publicId": "SYN-CTALTM-00182",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-331",
+      "publicId": "SYN-CTALTM-00183",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-332",
+      "publicId": "SYN-CTALTM-00184",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-333",
+      "publicId": "SYN-CTALTM-00185",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-334",
+      "publicId": "SYN-CTALTM-00186",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-335",
+      "publicId": "SYN-CTALTM-00187",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-336",
+      "publicId": "SYN-CTALTM-00188",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-337",
+      "publicId": "SYN-CTALTM-00189",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-338",
+      "publicId": "SYN-CTALTM-00190",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-339",
+      "publicId": "SYN-CTALTM-00191",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.4.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-340",
+      "publicId": "SYN-CTALTM-00192",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-341",
+      "publicId": "SYN-CTALTM-00193",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-342",
+      "publicId": "SYN-CTALTM-00194",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-343",
+      "publicId": "SYN-CTALTM-00195",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-344",
+      "publicId": "SYN-CTALTM-00196",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-345",
+      "publicId": "SYN-CTALTM-00197",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-346",
+      "publicId": "SYN-CTALTM-00198",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-347",
+      "publicId": "SYN-CTALTM-00199",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-348",
+      "publicId": "SYN-CTALTM-00200",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-349",
+      "publicId": "SYN-CTALTM-00201",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-350",
+      "publicId": "SYN-CTALTM-00202",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-351",
+      "publicId": "SYN-CTALTM-00203",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-352",
+      "publicId": "SYN-CTALTM-00204",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-353",
+      "publicId": "SYN-CTALTM-00205",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-354",
+      "publicId": "SYN-CTALTM-00206",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-355",
+      "publicId": "SYN-CTALTM-00207",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-356",
+      "publicId": "SYN-CTALTM-00208",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-357",
+      "publicId": "SYN-CTALTM-00209",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-358",
+      "publicId": "SYN-CTALTM-00210",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-359",
+      "publicId": "SYN-CTALTM-00211",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-360",
+      "publicId": "SYN-CTALTM-00212",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-361",
+      "publicId": "SYN-CTALTM-00213",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-362",
+      "publicId": "SYN-CTALTM-00214",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-363",
+      "publicId": "SYN-CTALTM-00215",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-364",
+      "publicId": "SYN-CTALTM-00216",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-370",
+      "publicId": "SYN-CTALTM-00217",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-372",
+      "publicId": "SYN-CTALTM-00218",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-374",
+      "publicId": "SYN-CTALTM-00219",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-376",
+      "publicId": "SYN-CTALTM-00220",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-378",
+      "publicId": "SYN-CTALTM-00221",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-379",
+      "publicId": "SYN-CTALTM-00222",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-380",
+      "publicId": "SYN-CTALTM-00223",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-382",
+      "publicId": "SYN-CTALTM-00224",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-383",
+      "publicId": "SYN-CTALTM-00225",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-384",
+      "publicId": "SYN-CTALTM-00226",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-385",
+      "publicId": "SYN-CTALTM-00227",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-386",
+      "publicId": "SYN-CTALTM-00228",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-387",
+      "publicId": "SYN-CTALTM-00229",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-389",
+      "publicId": "SYN-CTALTM-00230",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-390",
+      "publicId": "SYN-CTALTM-00231",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-391",
+      "publicId": "SYN-CTALTM-00232",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-392",
+      "publicId": "SYN-CTALTM-00233",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-393",
+      "publicId": "SYN-CTALTM-00234",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-395",
+      "publicId": "SYN-CTALTM-00235",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-396",
+      "publicId": "SYN-CTALTM-00236",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-397",
+      "publicId": "SYN-CTALTM-00237",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-400",
+      "publicId": "SYN-CTALTM-00238",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-401",
+      "publicId": "SYN-CTALTM-00239",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-404",
+      "publicId": "SYN-CTALTM-00240",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-405",
+      "publicId": "SYN-CTALTM-00241",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-407",
+      "publicId": "SYN-CTALTM-00242",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-410",
+      "publicId": "SYN-CTALTM-00243",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-412",
+      "publicId": "SYN-CTALTM-00244",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-414",
+      "publicId": "SYN-CTALTM-00245",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-415",
+      "publicId": "SYN-CTALTM-00246",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-416",
+      "publicId": "SYN-CTALTM-00247",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-417",
+      "publicId": "SYN-CTALTM-00248",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-418",
+      "publicId": "SYN-CTALTM-00249",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-420",
+      "publicId": "SYN-CTALTM-00250",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-421",
+      "publicId": "SYN-CTALTM-00251",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-423",
+      "publicId": "SYN-CTALTM-00252",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-424",
+      "publicId": "SYN-CTALTM-00253",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-425",
+      "publicId": "SYN-CTALTM-00254",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-427",
+      "publicId": "SYN-CTALTM-00255",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-429",
+      "publicId": "SYN-CTALTM-00256",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-430",
+      "publicId": "SYN-CTALTM-00257",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-432",
+      "publicId": "SYN-CTALTM-00258",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-434",
+      "publicId": "SYN-CTALTM-00259",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-435",
+      "publicId": "SYN-CTALTM-00260",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-436",
+      "publicId": "SYN-CTALTM-00261",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-437",
+      "publicId": "SYN-CTALTM-00262",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-438",
+      "publicId": "SYN-CTALTM-00263",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-441",
+      "publicId": "SYN-CTALTM-00264",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-443",
+      "publicId": "SYN-CTALTM-00265",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-444",
+      "publicId": "SYN-CTALTM-00266",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-445",
+      "publicId": "SYN-CTALTM-00267",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-446",
+      "publicId": "SYN-CTALTM-00268",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-448",
+      "publicId": "SYN-CTALTM-00269",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-449",
+      "publicId": "SYN-CTALTM-00270",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-450",
+      "publicId": "SYN-CTALTM-00271",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-451",
+      "publicId": "SYN-CTALTM-00272",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-453",
+      "publicId": "SYN-CTALTM-00273",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-454",
+      "publicId": "SYN-CTALTM-00274",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-455",
+      "publicId": "SYN-CTALTM-00275",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-456",
+      "publicId": "SYN-CTALTM-00276",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.4.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-457",
+      "publicId": "SYN-CTALTM-00277",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-458",
+      "publicId": "SYN-CTALTM-00278",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-460",
+      "publicId": "SYN-CTALTM-00279",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-462",
+      "publicId": "SYN-CTALTM-00280",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-463",
+      "publicId": "SYN-CTALTM-00281",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-465",
+      "publicId": "SYN-CTALTM-00282",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-466",
+      "publicId": "SYN-CTALTM-00283",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-467",
+      "publicId": "SYN-CTALTM-00284",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-468",
+      "publicId": "SYN-CTALTM-00285",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-470",
+      "publicId": "SYN-CTALTM-00286",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-471",
+      "publicId": "SYN-CTALTM-00287",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-472",
+      "publicId": "SYN-CTALTM-00288",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-475",
+      "publicId": "SYN-CTALTM-00289",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-476",
+      "publicId": "SYN-CTALTM-00290",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-477",
+      "publicId": "SYN-CTALTM-00291",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.2.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-479",
+      "publicId": "SYN-CTALTM-00292",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-481",
+      "publicId": "SYN-CTALTM-00293",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.3.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-484",
+      "publicId": "SYN-CTALTM-00294",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-485",
+      "publicId": "SYN-CTALTM-00295",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.5.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-487",
+      "publicId": "SYN-CTALTM-00296",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-488",
+      "publicId": "SYN-CTALTM-00297",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-1.6.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-489",
+      "publicId": "SYN-CTALTM-00298",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-490",
+      "publicId": "SYN-CTALTM-00299",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-492",
+      "publicId": "SYN-CTALTM-00300",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-494",
+      "publicId": "SYN-CTALTM-00301",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-495",
+      "publicId": "SYN-CTALTM-00302",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-2.3.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-498",
+      "publicId": "SYN-CTALTM-00303",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-499",
+      "publicId": "SYN-CTALTM-00304",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctaltm-500",
+      "publicId": "SYN-CTALTM-00305",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTAL-TM_Syllabus_v3.0_zKjKsaN.pdf",
+      "referenceTitle": "ISTQB CTAL-TM v3.0 — LO TM-3.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
     }
   ]
 }

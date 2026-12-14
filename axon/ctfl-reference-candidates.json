@@ -1981,6 +1981,1104 @@
       "reference": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
       "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-6.2.1",
       "reviewNote": "Correspondência temática direta."
+    },
+    {
+      "internalId": "ch1-101",
+      "publicId": "SYN-CTFL-00221",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.5.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-63",
+      "publicId": "SYN-CTFL-00222",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-64",
+      "publicId": "SYN-CTFL-00223",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-65",
+      "publicId": "SYN-CTFL-00224",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-66",
+      "publicId": "SYN-CTFL-00225",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.4.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-68",
+      "publicId": "SYN-CTFL-00226",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-69",
+      "publicId": "SYN-CTFL-00227",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-70",
+      "publicId": "SYN-CTFL-00228",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-71",
+      "publicId": "SYN-CTFL-00229",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-72",
+      "publicId": "SYN-CTFL-00230",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.4.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-74",
+      "publicId": "SYN-CTFL-00231",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-75",
+      "publicId": "SYN-CTFL-00232",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-76",
+      "publicId": "SYN-CTFL-00233",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-77",
+      "publicId": "SYN-CTFL-00234",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-78",
+      "publicId": "SYN-CTFL-00235",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.4.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-79",
+      "publicId": "SYN-CTFL-00236",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-80",
+      "publicId": "SYN-CTFL-00237",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-82",
+      "publicId": "SYN-CTFL-00238",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-83",
+      "publicId": "SYN-CTFL-00239",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.4.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-85",
+      "publicId": "SYN-CTFL-00240",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.4.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-86",
+      "publicId": "SYN-CTFL-00241",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.4.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-87",
+      "publicId": "SYN-CTFL-00242",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.5.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-90",
+      "publicId": "SYN-CTFL-00243",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-91",
+      "publicId": "SYN-CTFL-00244",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-92",
+      "publicId": "SYN-CTFL-00245",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.4.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-93",
+      "publicId": "SYN-CTFL-00246",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.5.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch1-98",
+      "publicId": "SYN-CTFL-00247",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-1.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-41",
+      "publicId": "SYN-CTFL-00248",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-42",
+      "publicId": "SYN-CTFL-00249",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-45",
+      "publicId": "SYN-CTFL-00250",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-46",
+      "publicId": "SYN-CTFL-00251",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-48",
+      "publicId": "SYN-CTFL-00252",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-49",
+      "publicId": "SYN-CTFL-00253",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-52",
+      "publicId": "SYN-CTFL-00254",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-53",
+      "publicId": "SYN-CTFL-00255",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-54",
+      "publicId": "SYN-CTFL-00256",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-55",
+      "publicId": "SYN-CTFL-00257",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-56",
+      "publicId": "SYN-CTFL-00258",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.1.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-58",
+      "publicId": "SYN-CTFL-00259",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-59",
+      "publicId": "SYN-CTFL-00260",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-61",
+      "publicId": "SYN-CTFL-00261",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-62",
+      "publicId": "SYN-CTFL-00262",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-64",
+      "publicId": "SYN-CTFL-00263",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-65",
+      "publicId": "SYN-CTFL-00264",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch2-66",
+      "publicId": "SYN-CTFL-00265",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-2.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch3-40",
+      "publicId": "SYN-CTFL-00266",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch3-41",
+      "publicId": "SYN-CTFL-00267",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch3-44",
+      "publicId": "SYN-CTFL-00268",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch3-45",
+      "publicId": "SYN-CTFL-00269",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch3-46",
+      "publicId": "SYN-CTFL-00270",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch3-47",
+      "publicId": "SYN-CTFL-00271",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch3-49",
+      "publicId": "SYN-CTFL-00272",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch3-50",
+      "publicId": "SYN-CTFL-00273",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch3-52",
+      "publicId": "SYN-CTFL-00274",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch3-55",
+      "publicId": "SYN-CTFL-00275",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch3-56",
+      "publicId": "SYN-CTFL-00276",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch3-57",
+      "publicId": "SYN-CTFL-00277",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch3-61",
+      "publicId": "SYN-CTFL-00278",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch3-62",
+      "publicId": "SYN-CTFL-00279",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-3.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-102",
+      "publicId": "SYN-CTFL-00280",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-103",
+      "publicId": "SYN-CTFL-00281",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-104",
+      "publicId": "SYN-CTFL-00282",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.5.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-107",
+      "publicId": "SYN-CTFL-00283",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-108",
+      "publicId": "SYN-CTFL-00284",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-109",
+      "publicId": "SYN-CTFL-00285",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-110",
+      "publicId": "SYN-CTFL-00286",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.4.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-113",
+      "publicId": "SYN-CTFL-00287",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-114",
+      "publicId": "SYN-CTFL-00288",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.3.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-115",
+      "publicId": "SYN-CTFL-00289",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.4.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-117",
+      "publicId": "SYN-CTFL-00290",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.5.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-118",
+      "publicId": "SYN-CTFL-00291",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-120",
+      "publicId": "SYN-CTFL-00292",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-122",
+      "publicId": "SYN-CTFL-00293",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-124",
+      "publicId": "SYN-CTFL-00294",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.4.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-125",
+      "publicId": "SYN-CTFL-00295",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.5.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-86",
+      "publicId": "SYN-CTFL-00296",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-87",
+      "publicId": "SYN-CTFL-00297",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-88",
+      "publicId": "SYN-CTFL-00298",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.5.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-89",
+      "publicId": "SYN-CTFL-00299",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-90",
+      "publicId": "SYN-CTFL-00300",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-94",
+      "publicId": "SYN-CTFL-00301",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-95",
+      "publicId": "SYN-CTFL-00302",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.5.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-96",
+      "publicId": "SYN-CTFL-00303",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.5.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-97",
+      "publicId": "SYN-CTFL-00304",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch4-98",
+      "publicId": "SYN-CTFL-00305",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-4.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-100",
+      "publicId": "SYN-CTFL-00306",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-101",
+      "publicId": "SYN-CTFL-00307",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.1.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-103",
+      "publicId": "SYN-CTFL-00308",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-104",
+      "publicId": "SYN-CTFL-00309",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-105",
+      "publicId": "SYN-CTFL-00310",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-107",
+      "publicId": "SYN-CTFL-00311",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.3.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-108",
+      "publicId": "SYN-CTFL-00312",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-109",
+      "publicId": "SYN-CTFL-00313",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-111",
+      "publicId": "SYN-CTFL-00314",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.1.6",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-112",
+      "publicId": "SYN-CTFL-00315",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.1.7",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-71",
+      "publicId": "SYN-CTFL-00316",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-72",
+      "publicId": "SYN-CTFL-00317",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-74",
+      "publicId": "SYN-CTFL-00318",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.5.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-77",
+      "publicId": "SYN-CTFL-00319",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-78",
+      "publicId": "SYN-CTFL-00320",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.3.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-79",
+      "publicId": "SYN-CTFL-00321",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-80",
+      "publicId": "SYN-CTFL-00322",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-81",
+      "publicId": "SYN-CTFL-00323",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-83",
+      "publicId": "SYN-CTFL-00324",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-84",
+      "publicId": "SYN-CTFL-00325",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-85",
+      "publicId": "SYN-CTFL-00326",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-86",
+      "publicId": "SYN-CTFL-00327",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-89",
+      "publicId": "SYN-CTFL-00328",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-90",
+      "publicId": "SYN-CTFL-00329",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-92",
+      "publicId": "SYN-CTFL-00330",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-93",
+      "publicId": "SYN-CTFL-00331",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.2.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-94",
+      "publicId": "SYN-CTFL-00332",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.3.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-96",
+      "publicId": "SYN-CTFL-00333",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch5-98",
+      "publicId": "SYN-CTFL-00334",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-5.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch6-17",
+      "publicId": "SYN-CTFL-00335",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-6.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch6-19",
+      "publicId": "SYN-CTFL-00336",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-6.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch6-20",
+      "publicId": "SYN-CTFL-00337",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-6.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch6-21",
+      "publicId": "SYN-CTFL-00338",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-6.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch6-23",
+      "publicId": "SYN-CTFL-00339",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-6.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch6-25",
+      "publicId": "SYN-CTFL-00340",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-6.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch6-26",
+      "publicId": "SYN-CTFL-00341",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-6.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ch6-28",
+      "publicId": "SYN-CTFL-00342",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "referenceTitle": "ISTQB CTFL v4.0.1 — LO FL-6.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
     }
   ]
 }

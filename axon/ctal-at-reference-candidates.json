@@ -1,0 +1,2112 @@
+{
+  "exam": "ctal-at",
+  "lang": "pt-BR",
+  "records": [
+    {
+      "internalId": "ctalat-003",
+      "publicId": "SYN-CTALAT-00001",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-004",
+      "publicId": "SYN-CTALAT-00002",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-005",
+      "publicId": "SYN-CTALAT-00003",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-006",
+      "publicId": "SYN-CTALAT-00004",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-008",
+      "publicId": "SYN-CTALAT-00005",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-009",
+      "publicId": "SYN-CTALAT-00006",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-011",
+      "publicId": "SYN-CTALAT-00007",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-012",
+      "publicId": "SYN-CTALAT-00008",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-014",
+      "publicId": "SYN-CTALAT-00009",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-015",
+      "publicId": "SYN-CTALAT-00010",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-017",
+      "publicId": "SYN-CTALAT-00011",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-018",
+      "publicId": "SYN-CTALAT-00012",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-020",
+      "publicId": "SYN-CTALAT-00013",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-021",
+      "publicId": "SYN-CTALAT-00014",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-024",
+      "publicId": "SYN-CTALAT-00015",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-025",
+      "publicId": "SYN-CTALAT-00016",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-026",
+      "publicId": "SYN-CTALAT-00017",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-027",
+      "publicId": "SYN-CTALAT-00018",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-029",
+      "publicId": "SYN-CTALAT-00019",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-030",
+      "publicId": "SYN-CTALAT-00020",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-032",
+      "publicId": "SYN-CTALAT-00021",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-033",
+      "publicId": "SYN-CTALAT-00022",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-035",
+      "publicId": "SYN-CTALAT-00023",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-036",
+      "publicId": "SYN-CTALAT-00024",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-039",
+      "publicId": "SYN-CTALAT-00025",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-040",
+      "publicId": "SYN-CTALAT-00026",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-041",
+      "publicId": "SYN-CTALAT-00027",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-042",
+      "publicId": "SYN-CTALAT-00028",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-044",
+      "publicId": "SYN-CTALAT-00029",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-045",
+      "publicId": "SYN-CTALAT-00030",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-047",
+      "publicId": "SYN-CTALAT-00031",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-048",
+      "publicId": "SYN-CTALAT-00032",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-050",
+      "publicId": "SYN-CTALAT-00033",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.4.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-051",
+      "publicId": "SYN-CTALAT-00034",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.4.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-054",
+      "publicId": "SYN-CTALAT-00035",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-055",
+      "publicId": "SYN-CTALAT-00036",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-056",
+      "publicId": "SYN-CTALAT-00037",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-057",
+      "publicId": "SYN-CTALAT-00038",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-059",
+      "publicId": "SYN-CTALAT-00039",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-060",
+      "publicId": "SYN-CTALAT-00040",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-062",
+      "publicId": "SYN-CTALAT-00041",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-063",
+      "publicId": "SYN-CTALAT-00042",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-066",
+      "publicId": "SYN-CTALAT-00043",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-067",
+      "publicId": "SYN-CTALAT-00044",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-068",
+      "publicId": "SYN-CTALAT-00045",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-069",
+      "publicId": "SYN-CTALAT-00046",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-072",
+      "publicId": "SYN-CTALAT-00047",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-073",
+      "publicId": "SYN-CTALAT-00048",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-074",
+      "publicId": "SYN-CTALAT-00049",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-075",
+      "publicId": "SYN-CTALAT-00050",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-077",
+      "publicId": "SYN-CTALAT-00051",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-078",
+      "publicId": "SYN-CTALAT-00052",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-081",
+      "publicId": "SYN-CTALAT-00053",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-082",
+      "publicId": "SYN-CTALAT-00054",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-085",
+      "publicId": "SYN-CTALAT-00055",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-086",
+      "publicId": "SYN-CTALAT-00056",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-089",
+      "publicId": "SYN-CTALAT-00057",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-090",
+      "publicId": "SYN-CTALAT-00058",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-092",
+      "publicId": "SYN-CTALAT-00059",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-093",
+      "publicId": "SYN-CTALAT-00060",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-096",
+      "publicId": "SYN-CTALAT-00061",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-097",
+      "publicId": "SYN-CTALAT-00062",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-098",
+      "publicId": "SYN-CTALAT-00063",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-099",
+      "publicId": "SYN-CTALAT-00064",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-101",
+      "publicId": "SYN-CTALAT-00065",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-102",
+      "publicId": "SYN-CTALAT-00066",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-104",
+      "publicId": "SYN-CTALAT-00067",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-105",
+      "publicId": "SYN-CTALAT-00068",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-107",
+      "publicId": "SYN-CTALAT-00069",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-108",
+      "publicId": "SYN-CTALAT-00070",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-111",
+      "publicId": "SYN-CTALAT-00071",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-112",
+      "publicId": "SYN-CTALAT-00072",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-113",
+      "publicId": "SYN-CTALAT-00073",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-114",
+      "publicId": "SYN-CTALAT-00074",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-116",
+      "publicId": "SYN-CTALAT-00075",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-6.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-117",
+      "publicId": "SYN-CTALAT-00076",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-6.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-119",
+      "publicId": "SYN-CTALAT-00077",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-6.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-120",
+      "publicId": "SYN-CTALAT-00078",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-6.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-123",
+      "publicId": "SYN-CTALAT-00079",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-124",
+      "publicId": "SYN-CTALAT-00080",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-125",
+      "publicId": "SYN-CTALAT-00081",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-126",
+      "publicId": "SYN-CTALAT-00082",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-128",
+      "publicId": "SYN-CTALAT-00083",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-129",
+      "publicId": "SYN-CTALAT-00084",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-131",
+      "publicId": "SYN-CTALAT-00085",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-132",
+      "publicId": "SYN-CTALAT-00086",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-134",
+      "publicId": "SYN-CTALAT-00087",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-135",
+      "publicId": "SYN-CTALAT-00088",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-137",
+      "publicId": "SYN-CTALAT-00089",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-138",
+      "publicId": "SYN-CTALAT-00090",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-140",
+      "publicId": "SYN-CTALAT-00091",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-141",
+      "publicId": "SYN-CTALAT-00092",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-144",
+      "publicId": "SYN-CTALAT-00093",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-145",
+      "publicId": "SYN-CTALAT-00094",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-146",
+      "publicId": "SYN-CTALAT-00095",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-147",
+      "publicId": "SYN-CTALAT-00096",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-149",
+      "publicId": "SYN-CTALAT-00097",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-150",
+      "publicId": "SYN-CTALAT-00098",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-152",
+      "publicId": "SYN-CTALAT-00099",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-153",
+      "publicId": "SYN-CTALAT-00100",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-155",
+      "publicId": "SYN-CTALAT-00101",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-156",
+      "publicId": "SYN-CTALAT-00102",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-159",
+      "publicId": "SYN-CTALAT-00103",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-160",
+      "publicId": "SYN-CTALAT-00104",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-161",
+      "publicId": "SYN-CTALAT-00105",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-162",
+      "publicId": "SYN-CTALAT-00106",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-164",
+      "publicId": "SYN-CTALAT-00107",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-165",
+      "publicId": "SYN-CTALAT-00108",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-167",
+      "publicId": "SYN-CTALAT-00109",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-168",
+      "publicId": "SYN-CTALAT-00110",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-170",
+      "publicId": "SYN-CTALAT-00111",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.4.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-171",
+      "publicId": "SYN-CTALAT-00112",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.4.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-174",
+      "publicId": "SYN-CTALAT-00113",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-175",
+      "publicId": "SYN-CTALAT-00114",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-176",
+      "publicId": "SYN-CTALAT-00115",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-177",
+      "publicId": "SYN-CTALAT-00116",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-179",
+      "publicId": "SYN-CTALAT-00117",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-180",
+      "publicId": "SYN-CTALAT-00118",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-182",
+      "publicId": "SYN-CTALAT-00119",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-183",
+      "publicId": "SYN-CTALAT-00120",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-186",
+      "publicId": "SYN-CTALAT-00121",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-187",
+      "publicId": "SYN-CTALAT-00122",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-188",
+      "publicId": "SYN-CTALAT-00123",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-189",
+      "publicId": "SYN-CTALAT-00124",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-192",
+      "publicId": "SYN-CTALAT-00125",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-193",
+      "publicId": "SYN-CTALAT-00126",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-194",
+      "publicId": "SYN-CTALAT-00127",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-195",
+      "publicId": "SYN-CTALAT-00128",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-197",
+      "publicId": "SYN-CTALAT-00129",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-198",
+      "publicId": "SYN-CTALAT-00130",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-201",
+      "publicId": "SYN-CTALAT-00131",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-202",
+      "publicId": "SYN-CTALAT-00132",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-205",
+      "publicId": "SYN-CTALAT-00133",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-206",
+      "publicId": "SYN-CTALAT-00134",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-209",
+      "publicId": "SYN-CTALAT-00135",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-210",
+      "publicId": "SYN-CTALAT-00136",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-212",
+      "publicId": "SYN-CTALAT-00137",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-213",
+      "publicId": "SYN-CTALAT-00138",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-216",
+      "publicId": "SYN-CTALAT-00139",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-217",
+      "publicId": "SYN-CTALAT-00140",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-218",
+      "publicId": "SYN-CTALAT-00141",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-219",
+      "publicId": "SYN-CTALAT-00142",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-221",
+      "publicId": "SYN-CTALAT-00143",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-222",
+      "publicId": "SYN-CTALAT-00144",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-224",
+      "publicId": "SYN-CTALAT-00145",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-225",
+      "publicId": "SYN-CTALAT-00146",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-227",
+      "publicId": "SYN-CTALAT-00147",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-228",
+      "publicId": "SYN-CTALAT-00148",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-231",
+      "publicId": "SYN-CTALAT-00149",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-232",
+      "publicId": "SYN-CTALAT-00150",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-233",
+      "publicId": "SYN-CTALAT-00151",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-234",
+      "publicId": "SYN-CTALAT-00152",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-236",
+      "publicId": "SYN-CTALAT-00153",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-6.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-237",
+      "publicId": "SYN-CTALAT-00154",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-6.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-239",
+      "publicId": "SYN-CTALAT-00155",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-6.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-240",
+      "publicId": "SYN-CTALAT-00156",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-6.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-243",
+      "publicId": "SYN-CTALAT-00157",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-244",
+      "publicId": "SYN-CTALAT-00158",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-245",
+      "publicId": "SYN-CTALAT-00159",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-246",
+      "publicId": "SYN-CTALAT-00160",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-248",
+      "publicId": "SYN-CTALAT-00161",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-249",
+      "publicId": "SYN-CTALAT-00162",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-251",
+      "publicId": "SYN-CTALAT-00163",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-252",
+      "publicId": "SYN-CTALAT-00164",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-254",
+      "publicId": "SYN-CTALAT-00165",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-255",
+      "publicId": "SYN-CTALAT-00166",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-1.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-257",
+      "publicId": "SYN-CTALAT-00167",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-258",
+      "publicId": "SYN-CTALAT-00168",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-260",
+      "publicId": "SYN-CTALAT-00169",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-261",
+      "publicId": "SYN-CTALAT-00170",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-264",
+      "publicId": "SYN-CTALAT-00171",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-265",
+      "publicId": "SYN-CTALAT-00172",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-266",
+      "publicId": "SYN-CTALAT-00173",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-267",
+      "publicId": "SYN-CTALAT-00174",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-269",
+      "publicId": "SYN-CTALAT-00175",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-270",
+      "publicId": "SYN-CTALAT-00176",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-2.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-272",
+      "publicId": "SYN-CTALAT-00177",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-273",
+      "publicId": "SYN-CTALAT-00178",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-275",
+      "publicId": "SYN-CTALAT-00179",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-276",
+      "publicId": "SYN-CTALAT-00180",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-279",
+      "publicId": "SYN-CTALAT-00181",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-280",
+      "publicId": "SYN-CTALAT-00182",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-281",
+      "publicId": "SYN-CTALAT-00183",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-282",
+      "publicId": "SYN-CTALAT-00184",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-284",
+      "publicId": "SYN-CTALAT-00185",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-285",
+      "publicId": "SYN-CTALAT-00186",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-287",
+      "publicId": "SYN-CTALAT-00187",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-288",
+      "publicId": "SYN-CTALAT-00188",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.4.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-290",
+      "publicId": "SYN-CTALAT-00189",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.4.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-291",
+      "publicId": "SYN-CTALAT-00190",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-3.4.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-294",
+      "publicId": "SYN-CTALAT-00191",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-295",
+      "publicId": "SYN-CTALAT-00192",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-296",
+      "publicId": "SYN-CTALAT-00193",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-297",
+      "publicId": "SYN-CTALAT-00194",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-299",
+      "publicId": "SYN-CTALAT-00195",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-300",
+      "publicId": "SYN-CTALAT-00196",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-302",
+      "publicId": "SYN-CTALAT-00197",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-303",
+      "publicId": "SYN-CTALAT-00198",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-306",
+      "publicId": "SYN-CTALAT-00199",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-307",
+      "publicId": "SYN-CTALAT-00200",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-308",
+      "publicId": "SYN-CTALAT-00201",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-309",
+      "publicId": "SYN-CTALAT-00202",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-312",
+      "publicId": "SYN-CTALAT-00203",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-313",
+      "publicId": "SYN-CTALAT-00204",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-314",
+      "publicId": "SYN-CTALAT-00205",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-315",
+      "publicId": "SYN-CTALAT-00206",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-317",
+      "publicId": "SYN-CTALAT-00207",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-318",
+      "publicId": "SYN-CTALAT-00208",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-4.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-321",
+      "publicId": "SYN-CTALAT-00209",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-322",
+      "publicId": "SYN-CTALAT-00210",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-325",
+      "publicId": "SYN-CTALAT-00211",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-326",
+      "publicId": "SYN-CTALAT-00212",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-329",
+      "publicId": "SYN-CTALAT-00213",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-330",
+      "publicId": "SYN-CTALAT-00214",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-332",
+      "publicId": "SYN-CTALAT-00215",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-333",
+      "publicId": "SYN-CTALAT-00216",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.4",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-336",
+      "publicId": "SYN-CTALAT-00217",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-337",
+      "publicId": "SYN-CTALAT-00218",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-338",
+      "publicId": "SYN-CTALAT-00219",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-339",
+      "publicId": "SYN-CTALAT-00220",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.1.5",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-341",
+      "publicId": "SYN-CTALAT-00221",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-342",
+      "publicId": "SYN-CTALAT-00222",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-344",
+      "publicId": "SYN-CTALAT-00223",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-345",
+      "publicId": "SYN-CTALAT-00224",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.2",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-347",
+      "publicId": "SYN-CTALAT-00225",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-348",
+      "publicId": "SYN-CTALAT-00226",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.2.3",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-351",
+      "publicId": "SYN-CTALAT-00227",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-352",
+      "publicId": "SYN-CTALAT-00228",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-353",
+      "publicId": "SYN-CTALAT-00229",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-354",
+      "publicId": "SYN-CTALAT-00230",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-5.3.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-356",
+      "publicId": "SYN-CTALAT-00231",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-6.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-357",
+      "publicId": "SYN-CTALAT-00232",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-6.1.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-359",
+      "publicId": "SYN-CTALAT-00233",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-6.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    },
+    {
+      "internalId": "ctalat-360",
+      "publicId": "SYN-CTALAT-00234",
+      "state": "candidate",
+      "confidence": "média",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=9324",
+      "referenceTitle": "ISTQB CTAL-AT v2.0 — LO CTAL-AT-6.2.1",
+      "reviewNote": "LO do banco localizado no syllabus oficial por extração de texto."
+    }
+  ]
+}

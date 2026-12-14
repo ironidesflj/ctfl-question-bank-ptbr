@@ -11,9 +11,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 EXAMS = {
-    "ctfl": ("CTFL", "CTFL", "SYN-CTFL-", 220),
-    "ctal-ta": ("CTAL-TA", "CTALTA", "SYN-CTALTA-", 110),
-    "ctal-tm": ("CTAL-TM", "CTALTM", "SYN-CTALTM-", 101),
+    slug: (slug.upper(), slug.upper().replace("-", ""), "SYN-" + slug.upper().replace("-", "") + "-")
+    for slug in ("ctfl", "ctal-ta", "ctal-tm", "ct-ai", "ctal-at")
 }
 APPROVED_REFERENCE_PREFIXES = (
     "https://istqb.org/",
@@ -68,7 +67,8 @@ def verify(against_parent: bool = False) -> None:
     total = 0
     counts = {}
 
-    for exam_slug, (cert, exam_code, prefix, expected_count) in EXAMS.items():
+    for exam_slug, (cert, exam_code, prefix) in EXAMS.items():
+        expected_count = sum(q["cert"] == cert and q["pool"] == "study" for q in questions.values())
         ledger_path = f"axon/{exam_slug}-public-ids.json"
         references_path = ROOT / f"axon/{exam_slug}-reference-candidates.json"
         ledger = json.loads((ROOT / ledger_path).read_text())
