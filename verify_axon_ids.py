@@ -126,7 +126,12 @@ def verify(against_parent: bool = False) -> None:
             if review.get("confidence") not in ("alta", "média", "baixa"):
                 raise ValueError(f"{public_id} has an invalid confidence value")
             if review.get("state") == "candidate":
+                version = review.get("version", 1)
+                if type(version) is not int or version < 1:
+                    raise ValueError(f"{public_id} invalid snapshot version")
                 url = review.get("reference", "")
+                if "/sdm-uploads/ISTQB-CTAL-TA-Syllabus-v4.0-EN-4.pdf" in url:
+                    raise ValueError(f"{public_id} inaccessible syllabus URL")
                 if not url.startswith(APPROVED_REFERENCE_PREFIXES) or not review.get("referenceTitle"):
                     raise ValueError(f"{public_id} candidate has no approved primary reference")
             elif review.get("state") == "held":

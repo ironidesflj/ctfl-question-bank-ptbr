@@ -21,6 +21,18 @@ class AxonIdGuardTests(unittest.TestCase):
         for path in paths:
             (root / path).write_bytes((verify_axon_ids.ROOT / path).read_bytes())
 
+    def test_reference_migration_preserves_versions(self):
+        affected = {"ctfl": {48, 192, 199}, "ctal-ta": set(range(1, 111)) - {108, 110}}
+        for slug, sequences in affected.items():
+            path = verify_axon_ids.ROOT / f"axon/{slug}-reference-candidates.json"
+            records = json.loads(path.read_text())["records"]
+            by_seq = {int(r["publicId"].split("-")[-1]): r for r in records}
+            for seq in sequences:
+                record = by_seq[seq]
+                self.assertGreaterEqual(record.get("version", 1), 2)
+                if record["version"] == 2:
+                    self.assertEqual(record["reference"], "https://istqb.org/?sdm_process_download=1&download_id=5745")
+
     def test_published_id_cannot_be_remapped(self):
         previous = {"lastIssued": 1, "mappings": [{"internalId": "ch1-01", "publicId": "SYN-CTFL-00001"}]}
         current = {"lastIssued": 2, "mappings": [*previous["mappings"], {"internalId": "ch1-03", "publicId": "SYN-CTFL-00002"}]}
