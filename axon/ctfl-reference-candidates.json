@@ -430,9 +430,10 @@
       "internalId": "ch2-24",
       "state": "candidate",
       "confidence": "alta",
-      "reference": "https://istqb.org/wp-content/uploads/sdm-uploads/ISTQB-CTAL-TA-Syllabus-v4.0-EN-4.pdf",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=5745",
       "referenceTitle": "ISTQB CTAL-TA v4.0, §3.2.3 Scenario-Based Testing",
-      "reviewNote": "A seção diz que o modelo pode ser um use case, que os testes cobrem os cenários e que scenario-based testing ocorre com frequência em system/acceptance testing."
+      "reviewNote": "A seção diz que o modelo pode ser um use case, que os testes cobrem os cenários e que scenario-based testing ocorre com frequência em system/acceptance testing.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00049",
@@ -1726,9 +1727,10 @@
       "internalId": "ch4-70",
       "state": "candidate",
       "confidence": "alta",
-      "reference": "https://istqb.org/wp-content/uploads/sdm-uploads/ISTQB-CTAL-TA-Syllabus-v4.0-EN-4.pdf",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=5745",
       "referenceTitle": "Conteúdo complementar ao CTFL — ISTQB CTAL-TA v4.0 §3.2.3, Scenario-Based Testing",
-      "reviewNote": "A questão identifica no enunciado que este tópico não é exigido no CTFL v4.0.1."
+      "reviewNote": "A questão identifica no enunciado que este tópico não é exigido no CTFL v4.0.1.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00193",
@@ -1789,9 +1791,10 @@
       "internalId": "ch4-81",
       "state": "candidate",
       "confidence": "alta",
-      "reference": "https://istqb.org/wp-content/uploads/sdm-uploads/ISTQB-CTAL-TA-Syllabus-v4.0-EN-4.pdf",
+      "reference": "https://istqb.org/?sdm_process_download=1&download_id=5745",
       "referenceTitle": "Conteúdo complementar ao CTFL — ISTQB CTAL-TA v4.0 §3.2.3, Use Cases",
-      "reviewNote": "A questão identifica no enunciado que este tópico não é exigido no CTFL v4.0.1."
+      "reviewNote": "A questão identifica no enunciado que este tópico não é exigido no CTFL v4.0.1.",
+      "version": 2
     },
     {
       "publicId": "SYN-CTFL-00200",
