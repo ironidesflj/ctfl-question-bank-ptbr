@@ -2,7 +2,7 @@
  "meta": {
   "title": "Banco de Questões CTFL v4.0",
   "syllabus": "ISTQB Certified Tester Foundation Level v4.0",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "defaultLanguage": "pt",
   "availableLanguages": [
    "pt",
@@ -93,7 +93,7 @@
    "fer": "Ferramentas de Apoio ao Teste"
   },
   "total": 500,
-  "generatedDate": "2026-11-12"
+  "generatedDate": "2026-12-13"
  },
  "questions": [
   {
@@ -1537,10 +1537,10 @@
     "en": {
      "q": "Functional testing evaluates:",
      "options": [
-      "How the system behaves under stress, including performance and resource consumption",
-      "The degree to which the system satisfies operational and regulatory constraints",
-      "The internal structure of the code, including statement and branch coverage",
-      "What the system does, based on its specified functional requirements and behavior"
+      "How the system behaves, including performance and usability",
+      "The documentation",
+      "The internal structure of the code",
+      "What the system does according to its functional requirements"
      ],
      "exp": "Functional testing verifies the functions and behavior of the system (what it does) against its functional requirements."
     }
@@ -2253,21 +2253,21 @@
      "q": "Uma revisão informal caracteriza-se por:",
      "options": [
       "Processo totalmente documentado, com métricas e papéis definidos",
-      "Ausência de processo formal, baixo custo e resultados não documentados formalmente",
+      "Ausência de processo formal, baixo custo e dispensa de relatório formal",
       "Papéis rígidos e claramente definidos para cada participante",
       "Preparação individual obrigatória antes de cada reunião formal"
      ],
-     "exp": "Revisão informal não segue processo definido nem produz documentação formal; é rápida e barata."
+     "exp": "Uma revisão informal não segue um processo definido nem exige relatório formal. A equipe ainda pode registrar observações."
     },
     "en": {
      "q": "An informal review is characterized by:",
      "options": [
-      "A documented process with defined entry and exit criteria and metrics",
-      "No formal process, low overhead, and results not formally documented",
-      "Mandatory individual preparation before the review meeting takes place",
-      "Strictly defined roles including moderator, author, scribe, and reviewers"
+      "A fully documented process with metrics and defined roles",
+      "No formal process, low overhead and no requirement for formal reporting",
+      "Strict, clearly defined roles for each participant",
+      "Mandatory individual preparation before every formal meeting"
      ],
-     "exp": "Informal reviews have no defined process and produce no formal documentation; they are fast, low-cost, and flexible."
+     "exp": "An informal review follows no defined process and requires no formal report. The team may still record notes."
     }
    }
   },
@@ -2431,7 +2431,7 @@
       "Um erro de runtime detectado em um módulo já executado durante os testes",
       "Uma falha visual na interface gráfica apresentada ao usuário final"
      ],
-     "exp": "Revisões estáticas encontram defeitos em requisitos (ambiguidades, omissões) antes que o código seja escrito."
+     "exp": "Uma revisão estática pode identificar requisitos ambíguos ou contraditórios antes da implementação. O teste dinâmico exige um objeto de teste executável."
     },
     "en": {
      "q": "Which defect type is most effectively found by static testing but is difficult to detect through dynamic testing?",
@@ -2441,7 +2441,7 @@
       "A runtime error detected in a module that has already been executed",
       "A visual failure in the graphical user interface presented to the end user"
      ],
-     "exp": "Static testing uniquely finds standard violations, dead code, and inconsistencies in requirements that may never cause a runtime failure."
+     "exp": "A static review can identify ambiguous or contradictory requirements before code is written. Dynamic testing requires an executable test object."
     }
    }
   },
@@ -2832,22 +2832,22 @@
     "pt": {
      "q": "A análise de valor-fronteira (BVA) é eficaz porque:",
      "options": [
-      "Erros tendem a se concentrar nas fronteiras das partições",
+      "Defeitos tendem a se concentrar nas fronteiras das partições",
       "Defeitos raramente ocorrem nos limites das partições testadas",
       "Testa exaustivamente os valores possíveis da entrada",
       "Ignora completamente as partições válidas e inválidas"
      ],
-     "exp": "Defeitos frequentemente ocorrem nos limites; a BVA complementa o EP testando as fronteiras das partições."
+     "exp": "Defeitos tendem a se concentrar nas fronteiras das partições. Por exemplo, usar < em vez de ≤ pode excluir o próprio limite. A análise de valor-fronteira testa esses limites e seus vizinhos."
     },
     "en": {
      "q": "Boundary value analysis (BVA) is effective because:",
      "options": [
-      "Defects tend to cluster at the boundaries between partitions",
-      "It guarantees 100% statement coverage of the source code under test",
-      "It eliminates the need for equivalence partitioning by subsuming it",
-      "Boundary values are the easiest inputs for developers to implement correctly"
+      "Defects tend to cluster at partition boundaries",
+      "Defects rarely occur at the boundaries of tested partitions",
+      "It exhaustively tests every possible input value",
+      "It completely ignores valid and invalid partitions"
      ],
-     "exp": "Defects frequently occur at partition boundaries; BVA complements EP by specifically targeting these error-prone boundary values."
+     "exp": "Defects tend to cluster at partition boundaries. For example, using < instead of ≤ can exclude the boundary itself. Boundary value analysis tests these limits and their neighbors."
     }
    }
   },
@@ -3336,9 +3336,9 @@
      "q": "For an 'if' statement without an 'else' branch, which coverage criterion ensures the false path is also tested?",
      "options": [
       "Function coverage",
-      "Statement coverage, because all statements must be executed",
-      "No standard coverage criterion requires testing the false path of an if without else",
-      "Decision coverage, because each decision must evaluate to both true and false"
+      "Statement coverage",
+      "None",
+      "Decision coverage"
      ],
      "exp": "Without an else branch, 100% statement coverage can be achieved without testing the false path; decision coverage forces both true and false outcomes."
     }
@@ -8369,24 +8369,24 @@
    "answer": 3,
    "locales": {
     "pt": {
-     "q": "Um risco recebe uma probabilidade \"baixa\" (avaliada 1 em uma escala de 1-5) e um impacto \"catastrófico\" (avaliado 5). Qual é o nível de risco usando o cálculo padrão de probabilidade × impacto, e o que isso indica?",
+     "q": "A matriz deste projeto classifica pontuações de 5 a 9 como risco moderado que exige atenção. Um risco recebe uma probabilidade \"baixa\" (avaliada 1 em uma escala de 1-5) e um impacto \"catastrófico\" (avaliado 5). Qual é o nível de risco usando o cálculo padrão de probabilidade × impacto, e o que isso indica?",
      "options": [
       "Nível de risco = 1; este é o risco mais baixo possível, porque a probabilidade é considerada muito baixa e totalmente insignificante",
       "Nível de risco = 6; este é um risco claramente alto que requer mitigação imediata e atenção prioritária por parte da equipe de teste",
       "Nível de risco = 5; este é um risco de baixa prioridade que pode ser aceito sem mitigação adicional ou monitoramento contínuo",
       "Nível de risco = 5; este é um risco moderado que merece atenção apesar da baixa probabilidade, devido ao impacto catastrófico"
      ],
-     "exp": "O nível de risco é calculado como probabilidade × impacto: 1 × 5 = 5. A observação-chave é que mesmo com probabilidade baixa, o impacto catastrófico (5) significa que o risco merece atenção — o produto é moderado (5 em uma escala onde 25 é o máximo). A opção sobre nível de risco = 1 está incorreta porque confunde nível de risco com probabilidade (1 × 5 = 5, não 1). A opção sobre nível de risco = 6 está incorreta porque 1 × 5 = 5, não 6. A opção sobre nível de risco = 5 classificado como baixa prioridade está incorreta porque um risco com impacto catastrófico não deve ser aceito sem consideração, mesmo se a probabilidade for baixa. A opção sobre nível de risco = 5 classificado como risco moderado declara corretamente tanto o cálculo (5) quanto a interpretação (moderado, merece atenção devido ao impacto catastrófico)."
+     "exp": "A probabilidade 1 multiplicada pelo impacto 5 resulta em 5. A matriz do projeto define essa pontuação como moderada. A classificação depende dos limites adotados pelo projeto."
     },
     "en": {
-     "q": "A risk is assigned a likelihood of \"low\" (rated 1 on a 1-5 scale) and an impact of \"catastrophic\" (rated 5). What is the risk level using the standard likelihood × impact calculation, and what does this indicate?",
+     "q": "This project classifies scores from 5 through 9 as moderate risks requiring attention. A risk is assigned a likelihood of \"low\" (rated 1 on a 1-5 scale) and an impact of \"catastrophic\" (rated 5). What is the risk level using the standard likelihood × impact calculation, and what does this indicate?",
      "options": [
       "Risk level = 1; this is the lowest possible risk because the likelihood is considered very low and entirely negligible",
       "Risk level = 6; this is clearly a high risk that requires immediate mitigation and priority attention from the test team",
       "Risk level = 5; this is a low-priority risk that may be accepted without additional mitigation or continuous monitoring",
       "Risk level = 5; this is a moderate risk that warrants attention despite low likelihood, due to catastrophic impact"
      ],
-     "exp": "Risk level is calculated as likelihood × impact: 1 × 5 = 5. The key insight is that even though the likelihood is low, the catastrophic impact (5) means the risk warrants attention — the product is moderate (5 on a scale where 25 is maximum). The option about risk level = 1 is incorrect because it confuses risk level with likelihood (1 × 5 = 5, not 1). The option about risk level = 6 is incorrect because 1 × 5 = 5, not 6. The option about risk level = 5 classified as low priority is incorrect because a risk with catastrophic impact should not be accepted without consideration, even if likelihood is low. The option about risk level = 5 classified as moderate risk correctly states both the calculation (5) and the interpretation (moderate, warrants attention due to catastrophic impact)."
+     "exp": "Likelihood 1 multiplied by impact 5 gives 5. The project matrix defines that score as moderate. The classification depends on the thresholds adopted by the project."
     }
    }
   },
